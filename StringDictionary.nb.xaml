@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.nb.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>RaiDrive</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Angi Access Key ID</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Angi konto-ID</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Angi navn på bucket</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Velg endepunktet for bucket</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Dette endepunktet viser listen over bucket i alle regioner</system:String>
 	<system:String x:Key="Messages.EnterCompany">Angi et firma</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Angi vertsnavn eller IP-adresse</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Angi et navneområde</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Kontroller om banen{0} finnes, eller om tilgang er gitt.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Godkjenning eller autentisering mislyktes. Vil du autentisere på nytt?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Nedlastingskvoten er overskredet. Nedlastingsbegrensningene fastsettes av {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Serveren er opptatt. Prøv igjen senere.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Tilkoblingsmetoden til den eksterne lagringen er endret. Du må logge inn på nytt.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Godkjenning eller autentisering mislyktes. Vil du autentisere på nytt? (Hvis det fortsatt mislykkes, slett stasjonen og opprett den på nytt.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Autentisering mislyktes. Kontroller kontoen din (passordet).</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">Lisensen din er utløpt. Du må laste ned den nye versjonen. Trykk OK for å oppgradere.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive kan ikke bekrefte lisensen din.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">Opptil 8 stasjoner kan opprettes i gjeldende versjon</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Mottar alle noder fra MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Dette kan ta lang tid. Vent litt.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Venter på serveren</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Nytt forsøk {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Mottar filliste {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Mottar endringer {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Baner til monteringspunktmapper er kun tilgjengelig i tomme mapper på grunnleggende eller dynamiske NTFS-volumer.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Alternativet Offentlig for Lokal disk kreves for montering til mappe</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Enhetsdriveren er ikke installert på systemet ditt. Du må installere RaiDrive på nytt.</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">Trykk OK for å starte RaiDrive på nytt.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Skal vi komme i gang med RaiDrive?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">RaiDrive-tjenesten ble stoppet.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Filer som ennå ikke er lastet opp til stasjonen: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Kunne ikke kontrollere om det finnes filer som ennå ikke er lastet opp til stasjonen</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Innlogging mislyktes.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Logger inn. Vent et øyeblikk.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Kunne ikke koble til innloggingsserveren.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Du kan oppgradere til den nye versjonen</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Du kan oppgradere til versjon {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Du bruker den nyeste versjonen</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} filer ble ikke lagret på stasjonen</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 fil ble ikke lagret på stasjonen</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Kopier filene til en annen stasjon (for eksempel en lokal disk). Innenfor denne stasjonen kan filene ikke gis nytt navn eller flyttes. Endringene går tapt når stasjonen kobles fra.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Klikk på RaiDrive-ikonet på oppgavelinjen for å se denne listen igjen.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Hvis stasjonen kobles fra, går de ulagrede endringene tapt for godt. Kopier først filene til en annen stasjon. Vil du koble fra likevel?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Et stasjonsnavn kan ikke inneholde noen av følgende tegn:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Ikke bruk følgende reserverte navn:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Vent et øyeblikk</system:String>
@@ -133,9 +153,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">Enhetsdriver</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Koble fra etter inaktiv tid</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Duplisert bane</system:String>
-	<system:String x:Key="Phrases.FileInUse">Fil(er) i bruk: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">Filer i bruk: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Fil i bruk: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV-fillås</system:String>
 	<system:String x:Key="Phrases.FilePreview">Vis filforhåndsvisning</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Åpen</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Endret, ennå ikke lastet opp</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Laster opp</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Venter på opplasting</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Overvåk prosessers filtilgang</system:String>
 	<system:String x:Key="Phrases.FolderUrl">mappe-URL</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">mappe-URL eller ID</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">Skjul</system:String>
 	<system:String x:Key="Words.IdleTime">Inaktiv tid</system:String>
 	<system:String x:Key="Words.Import">Importer</system:String>
+	<system:String x:Key="Words.Jurisdiction">Jurisdiksjon</system:String>
 	<system:String x:Key="Words.Key">Nøkkel</system:String>
 	<system:String x:Key="Words.Language">Språk</system:String>
 	<system:String x:Key="Words.License">Lisens</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">Privat nøkkel</system:String>
 	<system:String x:Key="Words.Processed">Behandlet</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Prosessovervåking</system:String>
+	<system:String x:Key="Words.Uploaded">Lastet opp</system:String>
 	<system:String x:Key="Words.Product">Produkt</system:String>
 	<system:String x:Key="Words.Products">Produkter</system:String>
 	<system:String x:Key="Words.Progress">Fremdrift</system:String>

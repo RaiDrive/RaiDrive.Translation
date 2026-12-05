@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.sl.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>RaiDrive</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Vnesite ID ključa za dostop</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Vnesite ID računa</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Vnesite ime bucketa</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Izberite končno točko bucketa</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Ta končna točka prikaže buckete iz vseh regij</system:String>
 	<system:String x:Key="Messages.EnterCompany">Vnesite podjetje</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Vnesite ime gostitelja ali naslov IP</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Vnesite imenski prostor</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Preverite, ali pot{0} obstaja ali je dostop odobren.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Avtorizacija ali preverjanje pristnosti ni uspelo. Ali želite ponovno preveriti pristnost?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Kvota prenosa je bila presežena. Omejitve prenosov so pravilnik {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Strežnik je zaseden. Poskusite znova pozneje.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Način povezave z oddaljeno shrambo je spremenjen. Ponovno se morate prijaviti.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Avtorizacija ali preverjanje pristnosti ni uspelo. Ali želite ponovno preveriti pristnost? (Če še vedno ne uspe, izbrišite pogon in ga znova ustvarite.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Preverjanje ni uspelo. Preverite svoj račun (geslo).</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">Vaša licenca je potekla. Prenesti morate novo različico. Pritisnite V redu za nadgradnjo.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive ne more potrditi vaše licence.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">V trenutni različici je mogoče ustvariti do 8 pogonov</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Prejemanje vseh vozlišč iz storitve MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">To lahko traja dolgo. Prosim počakajte.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Čakanje na strežnik</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Ponovni poskus {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Prejemanje seznama datotek {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Prejemanje sprememb {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Poti do mape točke priklopa so na voljo samo v praznih mapah na osnovnih ali dinamičnih nosilcih NTFS.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Za priklop v mapo je potrebna možnost Javno lokalnega diska</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Gonilnik naprave ni nameščen v vašem sistemu. Ponovno morate namestiti RaiDrive.</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">Pritisnite V redu za ponovni zagon RaiDrive.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Naj začnemo z RaiDrive?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">Storitev RaiDrive je bila ustavljena.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Datoteke, ki še niso naložene na pogon: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Ni bilo mogoče preveriti, ali so datoteke, ki še niso naložene na pogon</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Prijava ni uspela.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Prijavljanje poteka. Počakajte trenutek.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Povezava s prijavnim strežnikom ni uspela.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Lahko nadgradite na novo različico</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Lahko nadgradite na različico {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Uporabljate najnovejšo različico</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">Število datotek, ki niso shranjene na pogon: {0}</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 datoteka ni bila shranjena na pogon</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Kopirajte datoteke na drug pogon (na primer na lokalni disk). Znotraj tega pogona datotek ni mogoče preimenovati ali premakniti. Ko prekinete povezavo s pogonom, bodo spremembe izgubljene.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Kliknite ikono RaiDrive v opravilni vrstici, če želite znova prikazati ta seznam.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Ob prekinitvi povezave bodo neshranjene spremembe trajno izgubljene. Najprej kopirajte datoteke na drug pogon. Želite vseeno prekiniti povezavo?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Oznaka nosilca ne sme vsebovati nobenega od naslednjih znakov:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Ne uporabljajte naslednjih rezerviranih imen:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Prosim počakajte trenutek</system:String>
@@ -134,8 +154,13 @@
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Prekini povezavo po času mirovanja</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Podvojena pot</system:String>
 	<system:String x:Key="Phrases.FileInUse">Datoteke v uporabi: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Datoteka v uporabi: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">Zaklepanje datoteke WebDAV</system:String>
 	<system:String x:Key="Phrases.FilePreview">Prikaži predogled datoteke</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Odprta</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Spremenjena, še ni naložena</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Nalaganje</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Čaka na nalaganje</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Spremljaj procesni dostop do datotek</system:String>
 	<system:String x:Key="Phrases.FolderUrl">URL mape</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">URL ali ID mape</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">Skrij</system:String>
 	<system:String x:Key="Words.IdleTime">Čas mirovanja</system:String>
 	<system:String x:Key="Words.Import">Uvozi</system:String>
+	<system:String x:Key="Words.Jurisdiction">Jurisdikcija</system:String>
 	<system:String x:Key="Words.Key">Ključ</system:String>
 	<system:String x:Key="Words.Language">Jezik</system:String>
 	<system:String x:Key="Words.License">Licenca</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">Zasebni ključ</system:String>
 	<system:String x:Key="Words.Processed">Obdelano</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Monitor procesa</system:String>
+	<system:String x:Key="Words.Uploaded">Naloženo</system:String>
 	<system:String x:Key="Words.Product">Izdelek</system:String>
 	<system:String x:Key="Words.Products">Izdelki</system:String>
 	<system:String x:Key="Words.Progress">Napredek</system:String>

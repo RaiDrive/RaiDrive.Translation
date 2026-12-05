@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.lv.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>RaiDrive</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Ievadiet Access Key ID</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Ievadiet konta ID</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Ievadiet bucket nosaukumu</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Izvēlieties bucket galapunktu</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Šis galapunkts parāda visu reģionu bucket sarakstu</system:String>
 	<system:String x:Key="Messages.EnterCompany">Ievadiet uzņēmumu</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Ievadiet resursdatora nosaukumu vai IP adresi</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Ievadiet nosaukumtelpu</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Lūdzu, pārbaudiet, vai ceļš{0} pastāv un vai ir piešķirta piekļuve.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Autorizācija vai autentifikācija neizdevās. Vai vēlaties autentificēties vēlreiz?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Lejupielādes kvota ir pārsniegta. Lejupielādes ierobežojumus nosaka {0} politika.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Serveris ir aizņemts. Lūdzu, mēģiniet vēlreiz vēlāk.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Savienojuma metode ar attālo krātuvi ir mainījusies. Jums jāpiesakās vēlreiz.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Autorizācija vai autentifikācija neizdevās. Vai vēlaties autentificēties vēlreiz? (Ja tas joprojām neizdodas, dzēsiet disku un izveidojiet to no jauna.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Autentifikācija neizdevās. Lūdzu, pārbaudiet savu kontu (paroli).</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">Jūsu licences termiņš ir beidzies. Jums jālejupielādē jaunā versija. Nospiediet &quot;Labi&quot;, lai jauninātu.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive nevar pārbaudīt jūsu licenci.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">Pašreizējā versijā var izveidot līdz 8 diskiem</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Saņem visus mezglus no MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Tas var aizņemt ilgu laiku. Lūdzu, uzgaidiet.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Gaida serveri</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Atkārtots mēģinājums {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Saņem failu sarakstu {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Saņem izmaiņas {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Piesaistes punkta mapju ceļi ir pieejami tikai tukšās mapēs pamata vai dinamiskajos NTFS sējumos.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Piesaistei mapei nepieciešama lokālā diska opcija &quot;Publisks&quot;</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Jūsu sistēmā nav instalēts ierīces draiveris. Jums jāinstalē RaiDrive no jauna.</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">Nospiediet &quot;Labi&quot;, lai restartētu RaiDrive.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Vai sākam darbu ar RaiDrive?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">RaiDrive pakalpojums tika apturēts.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Diskā vēl neaugšupielādētie faili: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Neizdevās pārbaudīt, vai ir diskā vēl neaugšupielādēti faili</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Pieteikšanās neizdevās.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Notiek pieteikšanās. Lūdzu, uzgaidiet brīdi.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Neizdevās izveidot savienojumu ar pieteikšanās serveri.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Jūs varat jaunināt uz jauno versiju</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Jūs varat jaunināt uz versiju {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Jūs izmantojat jaunāko versiju</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">Diskā nesaglabāto failu skaits: {0}</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 fails netika saglabāts diskā</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Kopējiet failus uz citu disku (piemēram, lokālo disku). Šajā diskā failus nevar pārdēvēt vai pārvietot. Atvienojot disku, izmaiņas tiks zaudētas.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Noklikšķiniet uz RaiDrive ikonas uzdevumjoslā, lai atkal skatītu šo sarakstu.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Atvienojot disku, nesaglabātās izmaiņas tiks neatgriezeniski zaudētas. Vispirms kopējiet failus uz citu disku. Vai tomēr atvienot?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Diska nosaukumā nedrīkst būt neviena no šīm rakstzīmēm:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Neizmantojiet šādus rezervētus nosaukumus:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Lūdzu, uzgaidiet brīdi</system:String>
@@ -134,8 +154,13 @@
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Atvienot pēc dīkstāves laika</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Dublēts ceļš</system:String>
 	<system:String x:Key="Phrases.FileInUse">Izmantotie faili: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Izmantotais fails: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV faila bloķēšana</system:String>
 	<system:String x:Key="Phrases.FilePreview">Priekšskatīt failu</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Atvērts</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Mainīts, vēl nav augšupielādēts</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Notiek augšupielāde</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Gaida augšupielādi</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Uzraudzīt procesu piekļuvi failiem</system:String>
 	<system:String x:Key="Phrases.FolderUrl">mapes URL</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">mapes URL vai ID</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">Slēpt</system:String>
 	<system:String x:Key="Words.IdleTime">Dīkstāves laiks</system:String>
 	<system:String x:Key="Words.Import">Importēt</system:String>
+	<system:String x:Key="Words.Jurisdiction">Jurisdikcija</system:String>
 	<system:String x:Key="Words.Key">Atslēga</system:String>
 	<system:String x:Key="Words.Language">Valoda</system:String>
 	<system:String x:Key="Words.License">Licence</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">Privātā atslēga</system:String>
 	<system:String x:Key="Words.Processed">Apstrādāts</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Procesu monitors</system:String>
+	<system:String x:Key="Words.Uploaded">Augšupielādēts</system:String>
 	<system:String x:Key="Words.Product">Produkts</system:String>
 	<system:String x:Key="Words.Products">Produkti</system:String>
 	<system:String x:Key="Words.Progress">Progress</system:String>

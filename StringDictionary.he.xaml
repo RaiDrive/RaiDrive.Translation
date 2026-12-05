@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.he.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>RaiDrive</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">נא להזין את מזהה מפתח הגישה</system:String>
 	<system:String x:Key="Messages.EnterAccountID">נא להזין את מזהה החשבון</system:String>
 	<system:String x:Key="Messages.EnterBucketName">נא להזין שם Bucket</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">נא לבחור את נקודת הקצה של ה-Bucket</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">נקודת קצה זו מציגה את רשימת ה-Bucket של כל האזורים</system:String>
 	<system:String x:Key="Messages.EnterCompany">נא להזין חברה</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">אנא הזן שם מארח או כתובת IP</system:String>
 	<system:String x:Key="Messages.EnterNamespace">נא להזין מרחב שמות</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">אנא בדוק אם הנתיב{0} קיים או אם ניתנת גישה.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">ההרשאה או האימות נכשלו. האם תרצה לאמת מחדש?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">חרגת ממכסת ההורדות. הגבלות הורדה הן המדיניות של {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">השרת עמוס. נסה שוב מאוחר יותר.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">שיטת החיבור לאחסון המרוחק השתנתה. עליך להיכנס שוב.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">ההרשאה או האימות נכשלו. האם תרצה לאמת מחדש? (אם זה עדיין נכשל, מחק את הכונן וצור אותו מחדש.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">אימות נכשל. אנא בדוק את חשבונך (סיסמה).</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">פג תוקף הרישיון שלך. אתה צריך להוריד את הגרסה החדשה. לחץ על אישור כדי לשדרג.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive לא יכול לאמת את הרישיון שלך.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">ניתן ליצור עד 8 כוננים בגרסה הנוכחית</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">מקבל את כל הצמתים מ-MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">הפעולה עשויה להימשך זמן רב. אנא המתן.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">ממתין לשרת</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">ניסיון חוזר {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 מקבל את רשימת הקבצים {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 מקבל את השינויים {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">נתיבים לתיקיות נקודת עיגון זמינים רק בתיקיות ריקות באמצעי אחסון NTFS בסיסיים או דינמיים.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">נדרשת האפשרות &quot;ציבורי&quot; של דיסק מקומי כדי לעגן לתיקייה</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">מנהל ההתקן אינו מותקן במערכת שלך. אתה צריך להתקין מחדש את RaiDrive.</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">לחץ על אישור כדי להפעיל מחדש את RaiDrive.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">שנתחיל עם RaiDrive?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">שירות RaiDrive הופסק.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">קבצים שטרם הועלו לכונן: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">לא ניתן היה לבדוק אם יש קבצים שטרם הועלו לכונן</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">ההתחברות נכשלה.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">מתבצעת התחברות. אנא המתן רגע.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">לא ניתן היה להתחבר לשרת ההתחברות.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">ניתן לשדרג לגרסה החדשה</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">אתה יכול לשדרג לגרסה {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">אתה משתמש בגרסה העדכנית ביותר</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} קבצים לא נשמרו בכונן</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">קובץ אחד לא נשמר בכונן</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">העתק את הקבצים לכונן אחר (למשל לדיסק מקומי). בתוך כונן זה לא ניתן לשנות את שם הקבצים או להעביר אותם. השינויים יאבדו כאשר הכונן ינותק.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">לחץ על הסמל של RaiDrive בשורת המשימות כדי לראות שוב רשימה זו.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">ניתוק הכונן יגרום לאובדן לצמיתות של השינויים שלא נשמרו. תחילה העתק את הקבצים לכונן אחר. לנתק את הכונן בכל זאת?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">תווית אמצעי אחסון לא יכולה להכיל אף אחד מהתווים הבאים:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">אל תשתמש בשמות השמורים הבאים:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">אנא המתן לרגע</system:String>
@@ -134,8 +154,13 @@
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">התנתק לאחר זמן סרק</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">נתיב משוכפל</system:String>
 	<system:String x:Key="Phrases.FileInUse">קבצים בשימוש: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">קובץ בשימוש: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">נעילת קבצים של WebDAV</system:String>
 	<system:String x:Key="Phrases.FilePreview">הצג תצוגה מקדימה של הקובץ</system:String>
+	<system:String x:Key="Phrases.FileState.Open">פתוח</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">שונה, טרם הועלה</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">בהעלאה</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">ממתין להעלאה</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">מעקב אחר גישת תהליך לקבצים</system:String>
 	<system:String x:Key="Phrases.FolderUrl">כתובת האתר של התיקייה</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">כתובת URL או מזהה של התיקייה</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">הסתר</system:String>
 	<system:String x:Key="Words.IdleTime">זמן סרק</system:String>
 	<system:String x:Key="Words.Import">ייבוא</system:String>
+	<system:String x:Key="Words.Jurisdiction">תחום שיפוט</system:String>
 	<system:String x:Key="Words.Key">מפתח</system:String>
 	<system:String x:Key="Words.Language">שפה</system:String>
 	<system:String x:Key="Words.License">רישיון</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">מפתח פרטי</system:String>
 	<system:String x:Key="Words.Processed">מעובד</system:String>
 	<system:String x:Key="Words.ProcessMonitor">ניטור תהליכים</system:String>
+	<system:String x:Key="Words.Uploaded">הועלה</system:String>
 	<system:String x:Key="Words.Product">מוצר</system:String>
 	<system:String x:Key="Words.Products">מוצרים</system:String>
 	<system:String x:Key="Words.Progress">התקדמות</system:String>

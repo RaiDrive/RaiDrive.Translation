@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.de.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>Kasukoi</system:String>
 		<system:String>LordDamionDevil Maurice</system:String>
@@ -22,6 +26,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Bitte geben Sie die Zugriffsschlüssel-ID ein</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Bitte geben Sie die Konto-ID ein</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Bitte geben Sie einen Bucket-Namen ein</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Bitte wählen Sie den Endpunkt des Buckets aus</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Dieser Endpunkt listet die Buckets aller Regionen auf</system:String>
 	<system:String x:Key="Messages.EnterCompany">Bitte geben Sie ein Unternehmen ein</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Bitte geben Sie einen Hostnamen oder eine IP-Adresse ein</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Bitte geben Sie einen Namensraum ein</system:String>
@@ -45,6 +51,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Bitte überprüfen Sie, ob der Pfad{0} existiert oder überprüfen Sie die Zugriffsrechte.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Authorisierung oder Authentifikation fehlgeschlagen. Möchten Sie es noch mal versuchen?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Das Downloadvolumen wurde überschritten. Download Einschränkungen werden geregelt von {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Der Server ist ausgelastet. Versuchen Sie es später erneut.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Die Verbindungsmethode zum Speicher wurde geändert. Bitte melden Sie sich neu an.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Authorisierung oder Authentifikation fehlgeschlagen. Möchten Sie es noch mal versuchen? (Wenn es weiterhin fehlschlägt, löschen Sie das Laufwerk und erstellen Sie es neu.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Authentifizierung fehlgeschlagen. Bitte überprüfen Sie Account und Passwort.</system:String>
@@ -72,6 +79,12 @@
 	<system:String x:Key="Messages.License.Expired">Ihre Lizenz ist abgelaufen. Bitte installieren Sie die neueste Version. Drücken Sie OK zum Aktualisieren.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive kann Ihre Lizenz nicht überprüfen.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">In der aktuellen Version können bis zu 8 Laufwerke erstellt werden</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Alle Knoten werden von MEGA empfangen.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Dies kann lange dauern. Bitte warten Sie.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Warten auf den Server</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Erneuter Versuch {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Dateiliste wird empfangen {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Änderungen werden empfangen {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Bereitstellungspunkt-Ordnerpfade sind nur für leere Ordner auf Basis- oder dynamischen NTFS-Volumes verfügbar.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Um einen Ordner zuzuweisen, ist die Option „Öffentlich“ des Lokalen Datenträgers erforderlich.</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Treiber ist nicht auf Ihrem PC installiert. Bitte installieren Sie RaiDrive neu.</system:String>
@@ -95,6 +108,8 @@
 	<system:String x:Key="Messages.Service.Alive">Drücken Sie OK, um RaiDrive neu zu starten.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Sollen wir mit RaiDrive beginnen?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">RaiDrive Service wurde angehalten.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Noch nicht auf das Laufwerk hochgeladene Dateien: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Es konnte nicht geprüft werden, ob noch nicht auf das Laufwerk hochgeladene Dateien vorhanden sind</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Anmeldung fehlgeschlagen.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Anmeldung läuft. Bitte warten Sie einen Moment.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Verbindung zum Anmeldeserver nicht möglich.</system:String>
@@ -117,6 +132,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Sie können auf die neueste Version aktualisieren</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Sie können auf Version {0} aktualisieren</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Sie verwenden die neueste Version</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} Dateien wurden nicht auf dem Laufwerk gespeichert</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 Datei wurde nicht auf dem Laufwerk gespeichert</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Kopieren Sie die Dateien auf ein anderes Laufwerk (z. B. eine lokale Festplatte). Innerhalb dieses Laufwerks können die Dateien nicht umbenannt oder verschoben werden. Die Änderungen gehen verloren, wenn das Laufwerk getrennt wird.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Klicken Sie auf das RaiDrive-Symbol auf der Taskleiste, um diese Liste erneut anzuzeigen.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Beim Trennen gehen die nicht gespeicherten Änderungen endgültig verloren. Kopieren Sie die Dateien zuerst auf ein anderes Laufwerk. Möchten Sie das Laufwerk trotzdem trennen?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Das Label kann folgende Zeichen nicht enthalten:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Folgende Namen sind reserviert und nicht benutzbar:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Bitte warten Sie einen Moment</system:String>
@@ -134,9 +154,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">Gerätetreiber</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Nach Leerlaufzeit trennen</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Doppelter Pfad</system:String>
-	<system:String x:Key="Phrases.FileInUse">Datei(en) in Verwendung: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">Dateien in Verwendung: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Datei in Verwendung: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV Dateisperre</system:String>
 	<system:String x:Key="Phrases.FilePreview">Dateivorschau anzeigen</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Geöffnet</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Geändert, noch nicht hochgeladen</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Wird hochgeladen</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Wartet auf das Hochladen</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Überwachen Sie den Prozesszugriff auf Dateien</system:String>
 	<system:String x:Key="Phrases.FolderUrl">Ordner-URL</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">Ordner-URL oder ID</system:String>
@@ -253,6 +278,7 @@
 	<system:String x:Key="Words.Hide">Verstecken</system:String>
 	<system:String x:Key="Words.IdleTime">Leerlaufzeit</system:String>
 	<system:String x:Key="Words.Import">Importieren</system:String>
+	<system:String x:Key="Words.Jurisdiction">Hoheitsgebiet</system:String>
 	<system:String x:Key="Words.Key">Schlüssel</system:String>
 	<system:String x:Key="Words.Language">Sprache</system:String>
 	<system:String x:Key="Words.License">Lizenz</system:String>
@@ -283,6 +309,7 @@
 	<system:String x:Key="Words.PrivateKey">Privat Schlüssel</system:String>
 	<system:String x:Key="Words.Processed">Verarbeitet</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Prozessmonitor</system:String>
+	<system:String x:Key="Words.Uploaded">Hochgeladen</system:String>
 	<system:String x:Key="Words.Product">Produkt</system:String>
 	<system:String x:Key="Words.Products">Produkte</system:String>
 	<system:String x:Key="Words.Progress">Fortschritt</system:String>

@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.hu.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>lostprophet</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Kérjük, adja meg a hozzáférési kulcs azonosítóját</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Kérjük, adja meg a fiókazonosítót</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Kérjük, adja meg a bucket nevét</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Kérjük, válassza ki a bucket végpontját</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Ez a végpont az összes régió bucketjeit listázza</system:String>
 	<system:String x:Key="Messages.EnterCompany">Kérjük, adjon meg egy céget</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Kérem adjon meg egy kiszolgálónevet vagy IP címet</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Adjon meg egy névteret</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Kérem ellenőrizze, hogy az útvonal{0} létezik-e, vagy engedélyezett-e az elérése!</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Az engedélyezés vagy hitelesítés nem sikerült. Szeretné újraérvényesíteni?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Letöltési korlátozás meghaladva. A letöltési korlátozás a következő szabályozása: {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">A kiszolgáló foglalt. Kérjük, próbálja újra később.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">A kapcsolódási mód a távoli tárhelyhez megváltozott. Újra be kell jelentkeznie.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Az engedélyezés vagy hitelesítés nem sikerült. Szeretné újraérvényesíteni? (Ha ismét nem sikerül, törölje a meghajtót, és hozza létre újra.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Hitelesítés sikertelen. Kérem ellenőrizze a fiókját (jelszó)!</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">A licensz lejárt. Le kell töltenie az új verziót. Kattintson a Rendben-re a frissítéshez!</system:String>
 	<system:String x:Key="Messages.License.NotReady">A RaiDrive-nak nem sikerült ellenőriznie a licenszet.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">Maximum 8 meghajtó hozható létre az aktuális verzióban</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Az összes csomópont fogadása a MEGA-ból.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Ez sokáig tarthat. Kérjük, várjon.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Várakozás a kiszolgálóra</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Újrapróbálkozás {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Fájllista fogadása {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Módosítások fogadása {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">A csatlakoztatási pont mappaútvonalai csak üres mappákban érhetők el alap- vagy dinamikus NTFS köteteken.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Mappába való csatlakoztatáshoz a Helyi lemez Nyilvános beállítására van szükség</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Az eszközillesztő nincs feltelepítve. Újra kell telepítenie a RaiDrive-ot!</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">Nyomja meg a Rendben gombot a RaiDrive újraindításához.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Kezdjük a RaiDrive-val?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">A RaiDrive szolgáltatás leállt.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">A meghajtóra még fel nem töltött fájlok: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Nem sikerült ellenőrizni, vannak-e a meghajtóra még fel nem töltött fájlok</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">A bejelentkezés sikertelen.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Bejelentkezés folyamatban. Kérjük, várjon egy pillanatot.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Nem sikerült csatlakozni a bejelentkezési kiszolgálóhoz.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Frissíthet az új verzióra</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Frissíthet a következő verzióra: {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">A legfrissebb verziót használja</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} fájl nem lett mentve a meghajtóra</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 fájl nem lett mentve a meghajtóra</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Másolja a fájlokat egy másik meghajtóra (például helyi lemezre). Ezen a meghajtón belül a fájlok nem nevezhetők át és nem helyezhetők át. A módosítások elvesznek, ha a meghajtót leválasztja.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Ha újra látni szeretné ezt a listát, kattintson a tálcán a RaiDrive ikonjára.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Leválasztáskor a nem mentett módosítások véglegesen elvesznek. Először másolja a fájlokat egy másik meghajtóra. Mégis leválasztja a meghajtót?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Egy kötetcímke nem tartalmazhatja a következő karakterek egyikét sem:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Ne használja a következő lekorlátozott neveket:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Kérjük, várjon egy pillanatot</system:String>
@@ -134,8 +154,13 @@
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Kapcsolat megszakítása üresjárati idő után</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Duplikált útvonal</system:String>
 	<system:String x:Key="Phrases.FileInUse">Használatban lévő fájlok: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Használatban lévő fájl: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV fájlzár</system:String>
 	<system:String x:Key="Phrases.FilePreview">Fájl előnézete</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Megnyitva</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Módosítva, még nincs feltöltve</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Feltöltés folyamatban</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Feltöltésre vár</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">A folyamatok fájlokhoz való hozzáférésének figyelése</system:String>
 	<system:String x:Key="Phrases.FolderUrl">mappa URL-je</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">mappa URL vagy azonosító</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">Elrejt</system:String>
 	<system:String x:Key="Words.IdleTime">Üresjárati idő</system:String>
 	<system:String x:Key="Words.Import">Importálás</system:String>
+	<system:String x:Key="Words.Jurisdiction">Joghatóság</system:String>
 	<system:String x:Key="Words.Key">Kulcs</system:String>
 	<system:String x:Key="Words.Language">Nyelv</system:String>
 	<system:String x:Key="Words.License">Licensz</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">Privát kulcs</system:String>
 	<system:String x:Key="Words.Processed">Feldolgozva</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Folyamatfigyelő</system:String>
+	<system:String x:Key="Words.Uploaded">Feltöltve</system:String>
 	<system:String x:Key="Words.Product">Termék</system:String>
 	<system:String x:Key="Words.Products">Termékek</system:String>
 	<system:String x:Key="Words.Progress">Előrehaladás</system:String>

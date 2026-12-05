@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.th.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>yutthaphon</system:String>
 		<system:String>naruepanart</system:String>
@@ -22,6 +26,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">กรุณากรอกไอดีคีย์การเข้าถึง</system:String>
 	<system:String x:Key="Messages.EnterAccountID">กรุณากรอก ID บัญชี</system:String>
 	<system:String x:Key="Messages.EnterBucketName">โปรดป้อนชื่อที่ฝากข้อมูล</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">โปรดเลือกจุดสิ้นสุดของที่ฝากข้อมูล</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">จุดสิ้นสุดนี้แสดงรายการที่ฝากข้อมูลของทุกภูมิภาค</system:String>
 	<system:String x:Key="Messages.EnterCompany">กรุณากรอกชื่อบริษัท</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">โปรดกรอกชื่อโฮสต์หรือที่อยู่ไอพี</system:String>
 	<system:String x:Key="Messages.EnterNamespace">กรุณาใส่เนมสเปซ</system:String>
@@ -45,6 +51,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">โปรดตรวจสอบว่าเส้นทาง {0} มีอยู่หรือได้รับอนุญาตให้เข้าถึงหรือไม่</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">การให้สิทธิ์หรือการตรวจสอบสิทธิ์ล้มเหลว คุณต้องการยืนยันตัวตนอีกครั้งหรือไม่?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">เกินโควตาการดาวน์โหลดแล้ว ขีดจำกัดการดาวน์โหลดเป็นไปตามนโยบายของ {0}</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">เซิร์ฟเวอร์ไม่ว่าง โปรดลองใหม่อีกครั้งในภายหลัง</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">มีการเปลี่ยนแปลงการเชื่อมต่อไปยังพื้นที่จัดเก็บระยะไกล คุณจำเป็นต้องเข้าสู่ระบบใหม่อีกครั้ง</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">การให้สิทธิ์หรือการตรวจสอบสิทธิ์ล้มเหลว คุณต้องการยืนยันตัวตนอีกครั้งหรือไม่? (หากยังล้มเหลวอยู่ ให้ลบแล้วสร้างไดรฟ์ใหม่)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">การพิสูจน์ตัวตนล้มเหลว โปรดตรวจสอบบัญชีของคุณ (รหัสผ่าน)</system:String>
@@ -72,6 +79,12 @@
 	<system:String x:Key="Messages.License.Expired">ใบอนุญาตของคุณหมดอายุแล้ว คุณจำเป็นต้องดาวน์โหลดเวอร์ชั่นใหม่ โปรดกดตกลงเพื่ออัปเดต</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive ไม่สามารถตรวจสอบใบอนุญาตของคุณได้</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">เวอร์ชั่นนี้สามารถสร้างได้สูงสุด 8 ไดรฟ์</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">กำลังรับโหนดทั้งหมดจาก MEGA</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">อาจใช้เวลานาน กรุณารอสักครู่</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">กำลังรอเซิร์ฟเวอร์</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">ลองใหม่ {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 กำลังรับรายการไฟล์ {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 กำลังรับการเปลี่ยนแปลง {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">เส้นทางโฟลเดอร์จุดเมานต์ จะใช้ได้กับโฟลเดอร์ที่ว่างเปล่าในไดรฟ์ข้อมูล NTFS แบบพื้นฐานหรือแบบไดนามิกเท่านั้น</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">ต้องใช้ตัวเลือกสาธารณะของดิสก์ภายในเครื่องเพื่อเมานต์ไปยังโฟลเดอร์</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">ไดร์เวอร์อุปกรณ์ไม่ได้ถูกติดตั้งบนระบบของคุณ คุณจำเป็นต้องติดตั้ง RaiDrive ใหม่อีกครั้ง</system:String>
@@ -95,6 +108,8 @@
 	<system:String x:Key="Messages.Service.Alive">กดตกลงเพื่อเริ่ม RaiDrive ใหม่</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">เรามาเริ่มต้นกับ RaiDrive กันดีไหม?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">บริการ RaiDrive ถูกหยุด</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">ไฟล์ที่ยังไม่ได้อัปโหลดไปยังไดรฟ์: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">ไม่สามารถตรวจสอบได้ว่ามีไฟล์ที่ยังไม่ได้อัปโหลดไปยังไดรฟ์หรือไม่</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">ลงชื่อเข้าใช้ไม่สำเร็จ</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">กำลังลงชื่อเข้าใช้ กรุณารอสักครู่</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ลงชื่อเข้าใช้ได้</system:String>
@@ -117,6 +132,11 @@
 	<system:String x:Key="Messages.Upgrade.New">คุณสามารถอัปเดตเป็นเวอร์ชั่นใหม่</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">คุณสามารถอัปเดตเป็นเวอร์ชั่น {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">เวอร์ชั่นที่ใช้อยู่เป็นเวอร์ชั่นล่าสุด</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">มี {0} ไฟล์ที่ไม่ได้บันทึกลงในไดรฟ์</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">มี 1 ไฟล์ที่ไม่ได้บันทึกลงในไดรฟ์</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">คัดลอกไฟล์ไปยังไดรฟ์อื่น (เช่น ดิสก์ในเครื่อง) ภายในไดรฟ์นี้ไม่สามารถเปลี่ยนชื่อหรือย้ายไฟล์ได้ การเปลี่ยนแปลงจะหายไปเมื่อตัดการเชื่อมต่อไดรฟ์</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">คลิกไอคอน RaiDrive บนแถบงานเพื่อดูรายการนี้อีกครั้ง</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">หากตัดการเชื่อมต่อ การเปลี่ยนแปลงที่ยังไม่ได้บันทึกจะหายไปอย่างถาวร โปรดคัดลอกไฟล์ไปยังไดรฟ์อื่นก่อน คุณยังต้องการตัดการเชื่อมต่อหรือไม่?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">ชื่อไดรฟ์ต้องไม่ประกอบด้วยตัวอักษรต่อไปนี้ :</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">ห้ามใช้คำสงวนต่อไปนี้ :</system:String>
 	<system:String x:Key="Messages.WaitForMoment">กรุณารอสักครู่</system:String>
@@ -135,8 +155,13 @@
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">ตัดการเชื่อมต่อหลังจากไม่ได้ใช้งาน</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">เส้นทางซ้ำ</system:String>
 	<system:String x:Key="Phrases.FileInUse">ไฟล์ที่ใช้งานอยู่: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">ไฟล์ที่ใช้งานอยู่: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">การล็อกไฟล์ WebDAV</system:String>
 	<system:String x:Key="Phrases.FilePreview">ดูตัวอย่างไฟล์</system:String>
+	<system:String x:Key="Phrases.FileState.Open">เปิดอยู่</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">แก้ไขแล้ว ยังไม่ได้อัปโหลด</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">กำลังอัปโหลด</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">รอการอัปโหลด</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">ตรวจสอบกระบวนการที่เข้าถึงไฟล์</system:String>
 	<system:String x:Key="Phrases.FolderUrl">ลิ้งก์โฟลเดอร์</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">ลิ้งก์โฟลเดอร์หรือไอดี</system:String>
@@ -253,6 +278,7 @@
 	<system:String x:Key="Words.Hide">ซ่อน</system:String>
 	<system:String x:Key="Words.IdleTime">เวลาที่ไม่ได้ใช้งาน</system:String>
 	<system:String x:Key="Words.Import">นำเข้า</system:String>
+	<system:String x:Key="Words.Jurisdiction">เขตอำนาจศาล</system:String>
 	<system:String x:Key="Words.Key">คีย์</system:String>
 	<system:String x:Key="Words.Language">ภาษา</system:String>
 	<system:String x:Key="Words.License">ใบอนุญาต</system:String>
@@ -283,6 +309,7 @@
 	<system:String x:Key="Words.PrivateKey">คีย์ส่วนตัว</system:String>
 	<system:String x:Key="Words.Processed">ดำเนินการแล้ว</system:String>
 	<system:String x:Key="Words.ProcessMonitor">ตรวจสอบกระบวนการ</system:String>
+	<system:String x:Key="Words.Uploaded">อัปโหลดแล้ว</system:String>
 	<system:String x:Key="Words.Product">ผลิตภัณฑ์</system:String>
 	<system:String x:Key="Words.Products">ผลิตภัณฑ์</system:String>
 	<system:String x:Key="Words.Progress">ความคืบหน้า</system:String>

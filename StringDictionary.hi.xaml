@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.hi.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>RaiDrive</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">कृपया पहुँच कुंजी आईडी दर्ज करें</system:String>
 	<system:String x:Key="Messages.EnterAccountID">कृपया खाता आईडी दर्ज करें</system:String>
 	<system:String x:Key="Messages.EnterBucketName">कृपया एक बकेट नाम दर्ज करें</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">कृपया बकेट का एंडपॉइंट चुनें</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">यह एंडपॉइंट सभी क्षेत्रों के बकेट सूचीबद्ध करता है</system:String>
 	<system:String x:Key="Messages.EnterCompany">कृपया एक कंपनी दर्ज करें</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">कृपया एक होस्टनाम या आईपी पता दर्ज करें</system:String>
 	<system:String x:Key="Messages.EnterNamespace">कृपया एक नामस्थान दर्ज करें</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">कृपया जांचें कि क्या पथ{0} मौजूद है या यदि पहुंच प्रदान की गई है।</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">प्राधिकरण या प्रमाणीकरण विफल। क्या आप फिर से प्रमाणित करना चाहेंगे?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">डाउनलोड कोटा पार हो गया है। डाउनलोड प्रतिबंध {0} की नीति है।</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">सर्वर व्यस्त है। कृपया बाद में पुन: प्रयास करें।</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">रिमोट स्टोरेज से कनेक्शन विधि बदल गई है। आपको फिर से साइन इन करने की आवश्यकता है।</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">प्राधिकरण या प्रमाणीकरण विफल। क्या आप फिर से प्रमाणित करना चाहेंगे? (यदि यह अभी भी विफल रहता है, तो ड्राइव को हटा दें और इसे फिर से बनाएँ।)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">प्रमाणीकरण विफल रहा। कृपया अपना खाता (पासवर्ड) जांचें।</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">आपका लाइसेंस समाप्त हो गया है। आपको नया संस्करण डाउनलोड करने की आवश्यकता है। अपग्रेड करने के लिए ठीक दबाएं।</system:String>
 	<system:String x:Key="Messages.License.NotReady">रायड्राइव आपके लाइसेंस को मान्य नहीं कर सकता है।</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">वर्तमान संस्करण में अधिकतम 8 ड्राइव बनाए जा सकते हैं</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">MEGA से सभी नोड प्राप्त किए जा रहे हैं।</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">इसमें काफ़ी समय लग सकता है। कृपया प्रतीक्षा करें।</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">सर्वर की प्रतीक्षा की जा रही है</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">पुन: प्रयास {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 फ़ाइल सूची प्राप्त की जा रही है {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 परिवर्तन प्राप्त किए जा रहे हैं {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">माउंट बिंदु फ़ोल्डर पथ केवल मूल या गतिशील NTFS वॉल्यूम पर खाली फ़ोल्डर पर उपलब्ध हैं।</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">फ़ोल्डर में माउंट करने के लिए स्थानीय डिस्क का सार्वजनिक विकल्प आवश्यक है</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">डिवाइस ड्राइवर आपके सिस्टम पर स्थापित नहीं है। आपको रायड्राइव को पुनर्स्थापित करने की आवश्यकता है।</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">RaiDrive को पुनः आरंभ करने के लिए ठीक दबाएं।</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">क्या हम RaiDrive से शुरुआत करें?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">रायड्राइव सेवा बंद कर दी गई थी।</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">ड्राइव पर अभी तक अपलोड न हुई फ़ाइलें: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">यह जाँच नहीं की जा सकी कि ड्राइव पर अभी तक अपलोड न हुई फ़ाइलें हैं या नहीं</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">साइन इन विफल रहा।</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">साइन इन हो रहा है। कृपया थोड़ा प्रतीक्षा करें।</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">साइन इन सर्वर से कनेक्ट नहीं किया जा सका।</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">आप नए संस्करण में अपग्रेड कर सकते हैं</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">आप संस्करण {0} में अपग्रेड कर सकते हैं</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">आप नवीनतम संस्करण का उपयोग कर रहे हैं</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} फ़ाइलें ड्राइव पर सहेजी नहीं गईं</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 फ़ाइल ड्राइव पर सहेजी नहीं गई</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">फ़ाइलों को किसी दूसरी ड्राइव (जैसे लोकल डिस्क) में कॉपी करें। इस ड्राइव के भीतर फ़ाइलों का नाम बदला या उन्हें ले जाया नहीं जा सकता। ड्राइव डिस्कनेक्ट होने पर बदलाव मिट जाएँगे।</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">इस सूची को फिर से देखने के लिए कार्यपट्टी में RaiDrive आइकन पर क्लिक करें।</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">डिस्कनेक्ट करने पर न सहेजे गए बदलाव हमेशा के लिए मिट जाएँगे। पहले फ़ाइलों को किसी दूसरी ड्राइव में कॉपी करें। क्या आप फिर भी ड्राइव डिस्कनेक्ट करना चाहते हैं?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">वॉल्यूम लेबल में निम्न में से कोई भी वर्ण नहीं हो सकता है:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">निम्नलिखित आरक्षित नामों का प्रयोग न करें:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">कृपया एक पल के लिए प्रतीक्षा करें</system:String>
@@ -133,9 +153,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">डिवाइस ड्राइवर</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">निष्क्रिय समय के बाद डिस्कनेक्ट करें</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">डुप्लीकेट पथ</system:String>
-	<system:String x:Key="Phrases.FileInUse">फ़ाइल (फ़ाइलें) उपयोग में हैं: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">उपयोग में फ़ाइलें: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">उपयोग में फ़ाइल: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV फ़ाइल लॉक</system:String>
 	<system:String x:Key="Phrases.FilePreview">फ़ाइल पूर्वावलोकन दिखाएँ</system:String>
+	<system:String x:Key="Phrases.FileState.Open">खुली</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">संशोधित, अभी तक अपलोड नहीं हुई</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">अपलोड हो रही है</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">अपलोड की प्रतीक्षा में</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">फाइलों तक पहुंच प्रक्रिया की निगरानी करें</system:String>
 	<system:String x:Key="Phrases.FolderUrl">फ़ोल्डर यूआरएल</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">फ़ोल्डर यूआरएल या आईडी</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">छिपाना</system:String>
 	<system:String x:Key="Words.IdleTime">निष्क्रिय समय</system:String>
 	<system:String x:Key="Words.Import">आयात</system:String>
+	<system:String x:Key="Words.Jurisdiction">क्षेत्राधिकार</system:String>
 	<system:String x:Key="Words.Key">कुंजी</system:String>
 	<system:String x:Key="Words.Language">भाषा</system:String>
 	<system:String x:Key="Words.License">लाइसेंस</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">निजी कुंजी</system:String>
 	<system:String x:Key="Words.Processed">प्रसंस्कृत</system:String>
 	<system:String x:Key="Words.ProcessMonitor">प्रक्रिया मॉनिटर</system:String>
+	<system:String x:Key="Words.Uploaded">अपलोड हो गई</system:String>
 	<system:String x:Key="Words.Product">उत्पाद</system:String>
 	<system:String x:Key="Words.Products">उत्पाद</system:String>
 	<system:String x:Key="Words.Progress">प्रगति</system:String>

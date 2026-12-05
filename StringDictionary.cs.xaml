@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.cs.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>NenoRMa1eN</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Prosím zadejte ID přístupového klíče</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Zadejte ID účtu</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Zadejte název segmentu</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Vyberte koncový bod segmentu</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Tento koncový bod zobrazuje segmenty ze všech oblastí</system:String>
 	<system:String x:Key="Messages.EnterCompany">Zadejte prosím společnost</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Prosím zadejte jméno hostitele nebo adresu</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Zadejte jmenný prostor</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Prosím zkontrolujte, zda cesta{0} existuje a zda je přístupná.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Autorizace nebo autentifikace selhala. Přejete si opakovat akci?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Limit pro stahování/nahrávání je překročen. Omezení je způsobeno: {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Server je zaneprázdněný. Zkuste to znovu později.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Došlo ke změně v přístupu ke vzdálené jednotce. Je nutné se znovu přihlásit.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Autorizace nebo autentifikace selhala. Přejete si opakovat akci? (Pokud se tato chyba opakuje, smažte celou jednotku a začněte znovu.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Ověření uživatele selhalo. Prosím, zkontrolujte zadané údaje.</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">Vaše licence expirovala. Stáhněte si prosím novou verzi. Po kliknutí na OK zahájít upgrade.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive nemohl ověřit vaši licenci.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">V této verzi může být připojeno až 8 jednotek.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Přijímají se všechny uzly z MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Může to trvat dlouho. Počkejte prosím.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Čeká se na server</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Opakování {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Přijímá se seznam souborů {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Přijímají se změny {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Cesta ke složce bodu připojení je k dispozici pouze u prázdných složek na základních nebo dynamických svazcích NTFS.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Pro připojení do složky je vyžadována možnost Veřejné u Místního disku</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">RaiDrive musí být reinstalováno - chyba ovladače systému souborů.</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">Stisknutím OK restartujete RaiDrive.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Můžeme začít s RaiDrive?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">Služba RaiDrive byla zastavena.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Soubory, které ještě nebyly nahrány na jednotku: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Nepodařilo se zjistit, zda existují soubory, které ještě nebyly nahrány na jednotku</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Přihlášení se nezdařilo.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Probíhá přihlašování. Chvíli prosím počkejte.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">K přihlašovacímu serveru se nepodařilo připojit.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Nová verze programu je dostupná.</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Je dostupná nová verze: {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Využíváte poslední vydanou verzi</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">Počet souborů neuložených na jednotku: {0}</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 soubor nebyl uložen na jednotku</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Zkopírujte soubory na jinou jednotku (například na místní disk). V této jednotce nelze soubory přejmenovat ani přesunout. Po odpojení jednotky budou změny ztraceny.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Kliknutím na ikonu RaiDrive na hlavním panelu tento seznam znovu zobrazíte.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Po odpojení budou neuložené změny trvale ztraceny. Nejprve zkopírujte soubory na jinou jednotku. Chcete jednotku přesto odpojit?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Jméno svazku nemůže obsahovat žádný z těchto znaků:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Tento název je vyhrazen a nelze ho použít:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Počkejte prosím chvíli</system:String>
@@ -133,9 +153,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">Ovladač zařízení</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Odpojit po době nečinnosti</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Duplicitní cesta.</system:String>
-	<system:String x:Key="Phrases.FileInUse">Soubor(y) jsou používány: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">Používané soubory: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Používaný soubor: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">Zamykání souborů WebDAV</system:String>
 	<system:String x:Key="Phrases.FilePreview">Zobrazovat náhled souboru</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Otevřený</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Změněný, ještě nenahraný</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Nahrává se</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Čeká na nahrání</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Monitorovat pokusy o přístup k souborů</system:String>
 	<system:String x:Key="Phrases.FolderUrl">URL složky</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">URL složky nebo ID</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">Skrýt</system:String>
 	<system:String x:Key="Words.IdleTime">Doba nečinnosti</system:String>
 	<system:String x:Key="Words.Import">Import</system:String>
+	<system:String x:Key="Words.Jurisdiction">Jurisdikce</system:String>
 	<system:String x:Key="Words.Key">Klíč</system:String>
 	<system:String x:Key="Words.Language">Jazyk</system:String>
 	<system:String x:Key="Words.License">Licence</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">Privátní klíč</system:String>
 	<system:String x:Key="Words.Processed">Zpracováno</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Monitor procesů</system:String>
+	<system:String x:Key="Words.Uploaded">Nahráno</system:String>
 	<system:String x:Key="Words.Product">Produkt</system:String>
 	<system:String x:Key="Words.Products">Produkty</system:String>
 	<system:String x:Key="Words.Progress">Stav</system:String>

@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.ru.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>kostefun</system:String>
 		<system:String>ViktorOn</system:String>
@@ -22,6 +26,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Пожалуйста, введите ID ключа</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Пожалуйста, введите идентификатор учетной записи</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Пожалуйста, введите название контейнера</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Пожалуйста, выберите конечную точку контейнера</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Эта конечная точка показывает контейнеры всех регионов</system:String>
 	<system:String x:Key="Messages.EnterCompany">Пожалуйста, введите компанию</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Введите имя хоста или IP-адрес</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Пожалуйста, введите пространство имён</system:String>
@@ -45,6 +51,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Проверьте, существует ли путь {0} и разрешён ли доступ.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Ошибка авторизации/аутентификации. Повторить?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Превышена квота скачивания. Ограничение загрузки установлено политикой {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Сервер занят. Повторите попытку позже.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Изменён метод подключения к удалённому хранилищу. Войдите заново.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Ошибка авторизации/аутентификации. Повторить? (Если ошибка останется, создайте диск заново.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Ошибка аутентификации. Проверьте свою учётную запись (пароль).</system:String>
@@ -72,6 +79,12 @@
 	<system:String x:Key="Messages.License.Expired">Срок действия вашей лицензии истёк. Скачайте новую версию. Нажмите ОК для обновления.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive не может подтвердить вашу лицензию.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">В текущей версии может быть создано до 8 дисков</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Получение всех узлов из MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Это может занять много времени. Пожалуйста, подождите.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Ожидание сервера</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Повторная попытка {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Получение списка файлов {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Получение изменений {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Пути к точкам монтирования доступны только в пустых папках на базовых или динамических томах NTFS.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Чтобы назначить папку, требуется публичная опция Local Disk</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">В системе не установлен драйвер устройства. Переустановите RaiDrive.</system:String>
@@ -95,6 +108,8 @@
 	<system:String x:Key="Messages.Service.Alive">Нажмите ОК, чтобы перезапустить RaiDrive.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Начнем с RaiDrive?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">Служба RaiDrive была остановлена.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Файлы, ещё не выгруженные на диск: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Не удалось проверить, есть ли файлы, ещё не выгруженные на диск</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Не удалось выполнить вход.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Выполняется вход. Подождите немного.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Не удалось подключиться к серверу входа.</system:String>
@@ -117,6 +132,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Вы можете установить новую версию</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Возможно обновление до версии {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Вы используете новейшую версию</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">Файлов, не сохранённых на диске: {0}</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 файл не был сохранён на диске</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Скопируйте файлы на другой диск (например, на локальный диск). В пределах этого диска файлы нельзя переименовать или переместить. При отключении диска изменения будут потеряны.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Щелкните значок RaiDrive на панели задач, чтобы снова просмотреть этот список.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">При отключении несохранённые изменения будут безвозвратно потеряны. Сначала скопируйте файлы на другой диск. Всё равно отключить?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Метка тома не может содержать следующие символы:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Не используйте следующие зарезервированные имена:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Пожалуйста, подождите немного</system:String>
@@ -135,8 +155,13 @@
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Отключать после простоя</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Дублированный путь</system:String>
 	<system:String x:Key="Phrases.FileInUse">Используется файлов: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Используется файл: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">Блокировка файлов WebDAV</system:String>
 	<system:String x:Key="Phrases.FilePreview">Предварительный просмотр файла</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Открыт</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Изменён, ещё не выгружен</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Выгружается</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Ожидает выгрузки</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Мониторинг доступа к файлам</system:String>
 	<system:String x:Key="Phrases.FolderUrl">URL папки</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">URL папки или идентификатор</system:String>
@@ -253,6 +278,7 @@
 	<system:String x:Key="Words.Hide">Скрыть</system:String>
 	<system:String x:Key="Words.IdleTime">Время простоя</system:String>
 	<system:String x:Key="Words.Import">Импорт</system:String>
+	<system:String x:Key="Words.Jurisdiction">Юрисдикция</system:String>
 	<system:String x:Key="Words.Key">Ключ</system:String>
 	<system:String x:Key="Words.Language">Язык</system:String>
 	<system:String x:Key="Words.License">Лицензия</system:String>
@@ -283,6 +309,7 @@
 	<system:String x:Key="Words.PrivateKey">Приватный ключ</system:String>
 	<system:String x:Key="Words.Processed">Выполнено</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Монитор процесса</system:String>
+	<system:String x:Key="Words.Uploaded">Выгружен</system:String>
 	<system:String x:Key="Words.Product">Продукт</system:String>
 	<system:String x:Key="Words.Products">Продукты</system:String>
 	<system:String x:Key="Words.Progress">Ход выполнения</system:String>

@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.zh-Hans.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>SadPencil</system:String>
 		<system:String>whwlsfb</system:String>
@@ -23,6 +27,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">请输入 Access Key ID</system:String>
 	<system:String x:Key="Messages.EnterAccountID">请输入账号</system:String>
 	<system:String x:Key="Messages.EnterBucketName">请输入存储桶名称</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">请选择存储桶的端点</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">此端点会列出所有区域的存储桶</system:String>
 	<system:String x:Key="Messages.EnterCompany">请输入公司</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">请输入主机名称或 IP 地址</system:String>
 	<system:String x:Key="Messages.EnterNamespace">请输入命名空间</system:String>
@@ -46,6 +52,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">请检查路径 {0} 是否存在，或是否授予了读写权限。</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">授权或身份认证失败。是否重新认证？</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">已超出下载配额。下载限制来自 {0} 的政策。</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">服务器繁忙，请稍后重试。</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">远程服务器的连接方式已改变。您需要重新登录。</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">授权或身份验证失败。是否要重新验证？（如果仍然失败，请删除并重新建立该虚拟驱动器。）</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">认证失败。请检查您的账号密码。</system:String>
@@ -73,6 +80,12 @@
 	<system:String x:Key="Messages.License.Expired">您的授权已过期。需要您下载新版本。按 [确定] 进行升级。</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive 无法验证您的授权信息。</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">在当前版本里，您可以最多建立 8 个驱动器</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">正在从 MEGA 接收所有节点。</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">这可能需要很长时间，请稍候。</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">正在等待服务器</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">重试 {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 正在接收文件列表 {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 正在接收更改 {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">挂载到文件夹仅在基本或动态 NTFS 卷上的空文件夹上可用。</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">要挂载到文件夹，需要启用“本地磁盘”的“公开”选项</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">系统上未安装设备驱动程序。您需要重新安装 RaiDrive。</system:String>
@@ -96,6 +109,8 @@
 	<system:String x:Key="Messages.Service.Alive">按 [确定] 将重启 RaiDrive。</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">我们开始使用 RaiDrive 好吗？</system:String>
 	<system:String x:Key="Messages.Service.Stoped">RaiDrive 服务已停止。</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">尚未上传到驱动器的文件: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">无法检查是否有尚未上传到驱动器的文件</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">登录失败。</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">正在登录，请稍候。</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">无法连接到登录服务器。</system:String>
@@ -118,6 +133,11 @@
 	<system:String x:Key="Messages.Upgrade.New">您可以升级到最新版本</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">您可升级到版本: {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">您正在使用最新版本</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">有 {0} 个文件未保存到驱动器</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">有 1 个文件未保存到驱动器</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">请将文件复制到其他驱动器（例如本地磁盘）。在此驱动器内无法重命名或移动这些文件。断开驱动器连接后，更改将会丢失。</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">单击任务栏上的 RaiDrive 图标即可再次查看此列表。</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">断开连接后，未保存的更改将永久丢失。请先将文件复制到其他驱动器。仍要断开连接吗？</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">卷标不能含有以下字符:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">不可使用如下保留名称:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">请稍候</system:String>
@@ -136,8 +156,13 @@
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">空闲时间过后断开连接</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">重复的路径</system:String>
 	<system:String x:Key="Phrases.FileInUse">正在使用的文件: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">正在使用的文件: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV 文件锁</system:String>
 	<system:String x:Key="Phrases.FilePreview">文件预览</system:String>
+	<system:String x:Key="Phrases.FileState.Open">已打开</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">已修改，尚未上传</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">正在上传</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">等待上传</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">监视进程对文件的访问</system:String>
 	<system:String x:Key="Phrases.FolderUrl">文件夹网址</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">文件夹网址或 ID</system:String>
@@ -254,6 +279,7 @@
 	<system:String x:Key="Words.Hide">隐藏</system:String>
 	<system:String x:Key="Words.IdleTime">空闲时间</system:String>
 	<system:String x:Key="Words.Import">导入</system:String>
+	<system:String x:Key="Words.Jurisdiction">管辖权地</system:String>
 	<system:String x:Key="Words.Key">密钥</system:String>
 	<system:String x:Key="Words.Language">语言</system:String>
 	<system:String x:Key="Words.License">授权</system:String>
@@ -284,6 +310,7 @@
 	<system:String x:Key="Words.PrivateKey">私钥</system:String>
 	<system:String x:Key="Words.Processed">已处理</system:String>
 	<system:String x:Key="Words.ProcessMonitor">进程监视器</system:String>
+	<system:String x:Key="Words.Uploaded">已上传</system:String>
 	<system:String x:Key="Words.Product">产品</system:String>
 	<system:String x:Key="Words.Products">产品</system:String>
 	<system:String x:Key="Words.Progress">进度</system:String>

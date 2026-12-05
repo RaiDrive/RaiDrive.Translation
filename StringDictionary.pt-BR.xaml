@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.pt-BR.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>Louan "LoadSec" Fontenele</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Por favor, insira o ID da Chave de Acesso</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Por favor, insira o ID da Conta</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Por favor, insira o nome do bucket</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Por favor, selecione o ponto de extremidade do bucket</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Este ponto de extremidade lista os buckets de todas as regiões</system:String>
 	<system:String x:Key="Messages.EnterCompany">Por favor, insira o nome da empresa</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Por favor, insira um nome de host ou endereço IP</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Por favor, insira um namespace</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Verifique se o caminho {0} existe ou se a permissão de acesso foi concedida.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Falha na autorização ou autenticação. Deseja tentar autenticar novamente?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">A cota de download foi excedida. Restrições de download são políticas do {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">O servidor está ocupado. Tente novamente mais tarde.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">O método de conexão ao armazenamento remoto foi alterado. Você precisa entrar novamente.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Falha na autorização ou autenticação. Deseja tentar autenticar novamente? (Se o problema persistir, exclua a unidade e recrie-a.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Falha na autenticação. Verifique sua conta (senha).</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">Sua licença expirou. Você precisa baixar a nova versão. Pressione OK para atualizar.</system:String>
 	<system:String x:Key="Messages.License.NotReady">O RaiDrive não pode validar sua licença.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">Até 8 unidades podem ser criadas na versão atual</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Recebendo todos os nós do MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Isso pode demorar muito. Por favor aguarde.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Aguardando o servidor</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Nova tentativa {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Recebendo lista de arquivos {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Recebendo alterações {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Os caminhos de ponto de montagem estão disponíveis apenas em pastas vazias em volumes NTFS básicos ou dinâmicos.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">A opção Pública do Disco Local é necessária para montar na pasta</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">O driver do dispositivo não está instalado no seu sistema. Você precisa reinstalar o RaiDrive.</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">Pressione OK para reiniciar o RaiDrive.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Vamos começar com o RaiDrive?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">O serviço RaiDrive foi interrompido.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Arquivos ainda não enviados para a unidade: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Não foi possível verificar se há arquivos ainda não enviados para a unidade</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Falha ao entrar.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Entrando. Aguarde um momento.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Não foi possível conectar ao servidor de entrada.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Você pode atualizar para a nova versão</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Você pode atualizar para a versão {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Você está usando a versão mais recente</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} arquivos não foram salvos na unidade</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 arquivo não foi salvo na unidade</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Copie os arquivos para outra unidade (por exemplo, um disco local). Dentro desta unidade, os arquivos não podem ser renomeados nem movidos. As alterações serão perdidas quando a unidade for desconectada.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Clique no ícone do RaiDrive na barra de tarefas para ver esta lista novamente.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Ao desconectar, as alterações não salvas serão perdidas permanentemente. Primeiro copie os arquivos para outra unidade. Desconectar mesmo assim?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Um rótulo de volume não pode conter nenhum dos seguintes caracteres:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Não use os seguintes nomes reservados:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Por favor aguarde um momento</system:String>
@@ -133,9 +153,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">Driver do dispositivo</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Desconectar após tempo ocioso</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Caminho duplicado</system:String>
-	<system:String x:Key="Phrases.FileInUse">Arquivo(s) em uso: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">Arquivos em uso: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Arquivo em uso: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">Bloqueio de Arquivo WebDAV</system:String>
 	<system:String x:Key="Phrases.FilePreview">Pré-visualizar arquivo</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Aberto</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Modificado, ainda não enviado</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Enviando</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Aguardando envio</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Monitorar o acesso dos processos aos arquivos</system:String>
 	<system:String x:Key="Phrases.FolderUrl">URL da pasta</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">URL ou ID da pasta</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">Ocultar</system:String>
 	<system:String x:Key="Words.IdleTime">Tempo ocioso</system:String>
 	<system:String x:Key="Words.Import">Importar</system:String>
+	<system:String x:Key="Words.Jurisdiction">Jurisdição</system:String>
 	<system:String x:Key="Words.Key">Chave</system:String>
 	<system:String x:Key="Words.Language">Idioma</system:String>
 	<system:String x:Key="Words.License">Licença</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">Chave Privada</system:String>
 	<system:String x:Key="Words.Processed">Processado</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Monitor de Processos</system:String>
+	<system:String x:Key="Words.Uploaded">Enviado</system:String>
 	<system:String x:Key="Words.Product">Produto</system:String>
 	<system:String x:Key="Words.Products">Produtos</system:String>
 	<system:String x:Key="Words.Progress">Progresso</system:String>

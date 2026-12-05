@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.ro.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>foxhnd</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Vă rugăm să introduceți ID-ul cheii de acces</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Vă rugăm să introduceți ID-ul contului</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Introduceți un nume de bucket</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Selectați punctul final al bucket-ului</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Acest punct final listează bucket-urile din toate regiunile</system:String>
 	<system:String x:Key="Messages.EnterCompany">Vă rugăm să introduceți o companie</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Introduceți un hostname sau o adresa IP</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Vă rugăm să introduceți un spațiu de nume</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Verificați dacă calea{0} există sau dacă accesul este permis.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Autorizarea sau autentificarea au eșuat. Doriți să vă autentificați din nou?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Limita de descărcare a fost depășită. Restricțiile de descărcare sunt politica {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Serverul este ocupat. Încercați din nou mai târziu.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Metoda de conectare la stocarea la distanță a fost modificată. Trebuie să vă conectați din nou.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Autorizarea sau autentificarea au eșuat. Doriți să vă re-autentificați? (Dacă tot eșuează, ștergeți drive-ul și recreați-l.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Autentificarea a eșuat. Verificați-vă contul (parola).</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">Licența ta a expirat. Trebuie să descărcați noua versiune. Apăsați OK pentru a face upgrade.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive nu poate valida licența dumneavoastră.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">Pot fi create până la 8 unități în versiunea curentă</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Se primesc toate nodurile de la MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Acest lucru poate dura mult. Vă rugăm să așteptați.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Se așteaptă serverul</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Reîncercare {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Se primește lista de fișiere {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Se primesc modificările {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Căile folderului punct de montaj sunt disponibile numai pe dosarele goale, pe volume NTFS de bază sau dinamice.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Pentru a atribui un dosar, opțiunea publică pe disc local este necesară</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Driverul de dispozitiv nu este instalat pe sistem. Trebuie să reinstalați RaiDrive.</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">Apăsați OK pentru a reporni RaiDrive.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Să începem cu RaiDrive?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">Serviciul RaiDrive a fost oprit.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Fișiere încă neîncărcate pe unitate: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Nu s-a putut verifica dacă există fișiere încă neîncărcate pe unitate</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Conectarea a eșuat.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Se conectează. Așteptați un moment.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Nu s-a putut conecta la serverul de conectare.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Puteți să faceți upgrade la noua versiune</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Puteți trece la versiunea {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Utilizați cea mai recentă versiune</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">Fișiere nesalvate pe unitate: {0}</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 fișier nu a fost salvat pe unitate</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Copiați fișierele pe o altă unitate (de exemplu, pe un disc local). În această unitate, fișierele nu pot fi redenumite sau mutate. Modificările se vor pierde când unitatea este deconectată.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Faceți clic pe pictograma RaiDrive de pe bara de activități pentru a vedea din nou această listă.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">La deconectare, modificările nesalvate se vor pierde definitiv. Mai întâi copiați fișierele pe o altă unitate. Deconectați totuși unitatea?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">O etichetă de volum nu poate conține nici unul dintre următoarele caractere:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Nu folosiți urmatoarele nume rezervate:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Vă rugăm să așteptați un moment</system:String>
@@ -133,9 +153,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">Driver de dispozitiv</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Deconectați unitățile după timpul de inactivitate</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Cale duplicată</system:String>
-	<system:String x:Key="Phrases.FileInUse">Fișier(e) în uz: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">Fișiere în uz: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Fișier în uz: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">Blocare fișier WebDAV</system:String>
 	<system:String x:Key="Phrases.FilePreview">Previzualizați fișierul</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Deschis</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Modificat, încă neîncărcat</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Se încarcă</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">În așteptarea încărcării</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Monitorizați accesul procesului la fișiere</system:String>
 	<system:String x:Key="Phrases.FolderUrl">Adresa URL a folderului</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">Adresa URL a folderului sau ID</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">Ascunde</system:String>
 	<system:String x:Key="Words.IdleTime">Timp inactiv</system:String>
 	<system:String x:Key="Words.Import">Import</system:String>
+	<system:String x:Key="Words.Jurisdiction">Jurisdicție</system:String>
 	<system:String x:Key="Words.Key">Cheie</system:String>
 	<system:String x:Key="Words.Language">Limbă</system:String>
 	<system:String x:Key="Words.License">Licență</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">Cheie privată</system:String>
 	<system:String x:Key="Words.Processed">Procesat</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Monitor de proces</system:String>
+	<system:String x:Key="Words.Uploaded">Încărcat</system:String>
 	<system:String x:Key="Words.Product">Produs</system:String>
 	<system:String x:Key="Words.Products">Produse</system:String>
 	<system:String x:Key="Words.Progress">Progres</system:String>

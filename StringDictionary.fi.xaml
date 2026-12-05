@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.fi.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>RaiDrive</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Anna Access Key ID</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Anna tilin tunnus</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Anna säilön (bucket) nimi</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Valitse säilön (bucket) päätepiste</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Tämä päätepiste luettelee kaikkien alueiden säilöt (bucket)</system:String>
 	<system:String x:Key="Messages.EnterCompany">Anna yritys</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Anna isäntänimi tai IP-osoite</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Anna nimiavaruus</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Tarkista, onko polku{0} olemassa ja onko käyttöoikeus myönnetty.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Valtuutus tai todennus epäonnistui. Haluatko todentaa uudelleen?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Latauskiintiö on ylitetty. Latausrajoitukset perustuvat palvelun {0} käytäntöön.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Palvelin on varattu. Yritä myöhemmin uudelleen.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Yhteystapa etätallennustilaan on muuttunut. Sinun on kirjauduttava uudelleen sisään.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Valtuutus tai todennus epäonnistui. Haluatko todentaa uudelleen? (Jos tämä ei edelleenkään toimi, poista asema ja luo se uudelleen.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Todennus epäonnistui. Tarkista tilisi (salasana).</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">Käyttöoikeutesi on vanhentunut. Sinun on ladattava uusi versio. Paina OK päivittääksesi.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive ei voi vahvistaa käyttöoikeuttasi.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">Nykyisessä versiossa voi luoda enintään 8 asemaa</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Vastaanotetaan kaikkia solmuja MEGAsta.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Tämä voi kestää kauan. Odota.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Odotetaan palvelinta</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Uusi yritys {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Vastaanotetaan tiedostoluetteloa {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Vastaanotetaan muutoksia {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Liitospisteen kansiopolut ovat käytettävissä vain tyhjissä kansioissa perus- tai dynaamisen levyn NTFS-taltioilla.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Paikallislevyn Julkinen-asetus vaaditaan kansioon liittämistä varten</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Laiteajuria ei ole asennettu järjestelmääsi. Sinun on asennettava RaiDrive uudelleen.</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">Paina OK käynnistääksesi RaiDriven uudelleen.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Aloitetaanko RaiDriven käyttö?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">RaiDrive-palvelu pysäytettiin.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Asemaan vielä lähettämättömät tiedostot: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Ei voitu tarkistaa, onko asemaan vielä lähettämättömiä tiedostoja</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Sisäänkirjautuminen epäonnistui.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Kirjaudutaan sisään. Odota hetki.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Sisäänkirjautumispalvelimeen ei saatu yhteyttä.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Voit päivittää uuteen versioon</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Voit päivittää versioon {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Käytössäsi on uusin versio</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} tiedostoa ei tallennettu asemaan</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 tiedostoa ei tallennettu asemaan</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Kopioi tiedostot toiselle asemalle (esimerkiksi paikalliselle levylle). Tämän aseman sisällä tiedostoja ei voi nimetä uudelleen eikä siirtää. Muutokset menetetään, kun aseman yhteys katkaistaan.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Napsauta tehtäväpalkin RaiDrive-kuvaketta nähdäksesi tämän luettelon uudelleen.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Yhteyden katkaiseminen hävittää tallentamattomat muutokset pysyvästi. Kopioi tiedostot ensin toiselle asemalle. Haluatko silti katkaista yhteyden?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Aseman nimessä ei saa olla seuraavia merkkejä:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Älä käytä seuraavia varattuja nimiä:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Odota hetki</system:String>
@@ -133,9 +153,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">Laiteajuri</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Katkaise yhteys käyttämättömyyden jälkeen</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Päällekkäinen polku</system:String>
-	<system:String x:Key="Phrases.FileInUse">Tiedosto(t) käytössä: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">Käytössä olevat tiedostot: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Käytössä oleva tiedosto: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV-tiedostolukko</system:String>
 	<system:String x:Key="Phrases.FilePreview">Näytä tiedoston esikatselu</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Avoinna</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Muokattu, ei vielä lähetetty</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Lähetetään</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Odottaa lähetystä</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Valvo prosessien tiedostokäyttöä</system:String>
 	<system:String x:Key="Phrases.FolderUrl">kansion URL</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">kansion URL tai tunnus</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">Piilota</system:String>
 	<system:String x:Key="Words.IdleTime">Käyttämättömyysaika</system:String>
 	<system:String x:Key="Words.Import">Tuo</system:String>
+	<system:String x:Key="Words.Jurisdiction">Lainkäyttöalue</system:String>
 	<system:String x:Key="Words.Key">Avain</system:String>
 	<system:String x:Key="Words.Language">Kieli</system:String>
 	<system:String x:Key="Words.License">Käyttöoikeus</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">Yksityinen avain</system:String>
 	<system:String x:Key="Words.Processed">Käsitelty</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Prosessivalvonta</system:String>
+	<system:String x:Key="Words.Uploaded">Lähetetty</system:String>
 	<system:String x:Key="Words.Product">Tuote</system:String>
 	<system:String x:Key="Words.Products">Tuotteet</system:String>
 	<system:String x:Key="Words.Progress">Edistyminen</system:String>

@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.ar.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>Mugahedb</system:String>
 		<system:String>Abu3safeer</system:String>
@@ -23,6 +27,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">من فضلك أدخل Access Key ID</system:String>
 	<system:String x:Key="Messages.EnterAccountID">الرجاء إدخال معرف الحساب</system:String>
 	<system:String x:Key="Messages.EnterBucketName">الرجاء إدخال اسم المستودع</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">الرجاء تحديد نقطة النهاية الخاصة بالمستودع</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">تسرد نقطة النهاية هذه المستودعات في جميع المناطق</system:String>
 	<system:String x:Key="Messages.EnterCompany">الرجاء إدخال شركة</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">الرجاء ادخال اسم أو عنوان الخادم</system:String>
 	<system:String x:Key="Messages.EnterNamespace">الرجاء إدخال مساحة الاسم</system:String>
@@ -46,6 +52,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">الرجاء التحقق من أن المسار {0} موجود أو أن الوصول إليه متاح.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">فشل التحقق. هل تريد محاولة المصادقة مرة أخرى؟</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">تم استنفاذ حصة التنزيل. قيود التنزيل هي سياسة {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">الخادم مشغول. الرجاء إعادة المحاولة لاحقًا.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">اختلفت إعدادات الاتصال بوحدة التخزين البعيدة. يجب عليك إعادة تسجيل الدخول مرة أخرى.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">فشل التحقق. هل تريد محاولة المصادقة مرة أخرى؟ إذا استمر الخطأ، قم بحذف محرك الأقراص وإعادة تكوينه.</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">فشلت المصادقة. الرجاء مراجعة بيانات الدخول (كلمة المرور).</system:String>
@@ -73,6 +80,12 @@
 	<system:String x:Key="Messages.License.Expired">انتهت صلاحية الترخيص. يجب عليك الترقية للنسخة الأحدث. اختر موافق للترقية.</system:String>
 	<system:String x:Key="Messages.License.NotReady">لم نتمكن من التحقق من الترخيص</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">يمكن إنشاء حتى 8 محركات أقراص في هذه النسخة</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">جارٍ استلام جميع العُقد من MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">قد يستغرق ذلك وقتًا طويلًا. الرجاء الانتظار.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">في انتظار الخادم</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">إعادة المحاولة {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 جارٍ استلام قائمة الملفات {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 جارٍ استلام التغييرات {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">تتوفر مسارات مجلد نقطة التركيب فقط على المجلدات الفارغة في وحدات تخزين NTFS الأساسية أو الديناميكية.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">يلزم تفعيل خيار &quot;عام&quot; للقرص المحلي للتركيب في مجلد</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">برنامج تشغيل الجهاز غير مثبت على نظامك. عليك إعادة تثبيت RaiDrive.</system:String>
@@ -96,6 +109,8 @@
 	<system:String x:Key="Messages.Service.Alive">اضغط موافق لإعادة تشغيل RaiDrive.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">هل نبدأ مع RaiDrive؟</system:String>
 	<system:String x:Key="Messages.Service.Stoped">تم إيقاف خدمة RaiDrive</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">الملفات التي لم تُرفع بعد إلى محرك الأقراص: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">تعذر التحقق من وجود ملفات لم تُرفع بعد إلى محرك الأقراص</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">تعذّر تسجيل الدخول.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">جارٍ تسجيل الدخول. يرجى الانتظار لحظة.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">تعذّر الاتصال بخادم تسجيل الدخول.</system:String>
@@ -118,6 +133,11 @@
 	<system:String x:Key="Messages.Upgrade.New">يمكنك تحديث البرنامج</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">يمكنك التحديث إلى النسخة {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">أنت تستخدم أحدث إصدار</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">لم يتم حفظ {0} من الملفات في محرك الأقراص</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">لم يتم حفظ ملف واحد في محرك الأقراص</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">انسخ الملفات إلى محرك أقراص آخر (مثل قرص محلي). لا يمكن إعادة تسمية الملفات أو نقلها داخل محرك الأقراص هذا. ستُفقد التغييرات عند قطع اتصال محرك الأقراص.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">انقر فوق أيقونة RaiDrive على شريط المهام لعرض هذه القائمة مرة أخرى.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">سيؤدي قطع الاتصال إلى فقدان التغييرات غير المحفوظة نهائيًا. انسخ الملفات أولاً إلى محرك أقراص آخر. هل تريد قطع الاتصال رغم ذلك؟</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">اسم وحدة التخزين يجب ألا يحتوي على هذه الرموز:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">لا يسمح باستخدام هذه الأسماء المحجوزة:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">الرجاء الانتظار لحظة</system:String>
@@ -136,8 +156,13 @@
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">قطع الاتصال بعد وقت الخمول</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">المسار المكرر</system:String>
 	<system:String x:Key="Phrases.FileInUse">الملفات المستعملة: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">الملف المستعمل: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">قفل ملفات WebDAV</system:String>
 	<system:String x:Key="Phrases.FilePreview">معاينة ملف</system:String>
+	<system:String x:Key="Phrases.FileState.Open">مفتوح</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">معدَّل، لم يُرفع بعد</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">جارٍ الرفع</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">في انتظار الرفع</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">مراقبة وصول العمليات إلى الملفات</system:String>
 	<system:String x:Key="Phrases.FolderUrl">رابط المجلد</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">رابط المجلد أو المعرف</system:String>
@@ -254,6 +279,7 @@
 	<system:String x:Key="Words.Hide">إخفاء</system:String>
 	<system:String x:Key="Words.IdleTime">وقت الخمول</system:String>
 	<system:String x:Key="Words.Import">استيراد</system:String>
+	<system:String x:Key="Words.Jurisdiction">الولاية القضائية</system:String>
 	<system:String x:Key="Words.Key">مفتاح</system:String>
 	<system:String x:Key="Words.Language">اللغة</system:String>
 	<system:String x:Key="Words.License">الترخيص</system:String>
@@ -284,6 +310,7 @@
 	<system:String x:Key="Words.PrivateKey">مفتاح خاص</system:String>
 	<system:String x:Key="Words.Processed">تم تنفيذه</system:String>
 	<system:String x:Key="Words.ProcessMonitor">مراقب العمليات</system:String>
+	<system:String x:Key="Words.Uploaded">تم الرفع</system:String>
 	<system:String x:Key="Words.Product">المنتج</system:String>
 	<system:String x:Key="Words.Products">المنتجات</system:String>
 	<system:String x:Key="Words.Progress">التقدم</system:String>

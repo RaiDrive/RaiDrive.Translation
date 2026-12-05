@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.id.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>alif72</system:String>
 		<system:String>vzrenggamani</system:String>
@@ -22,6 +26,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Masukan Kunci Akses ID</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Silakan masukkan ID Akun</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Harap masukkan nama bucket</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Harap pilih titik akhir bucket</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Titik akhir ini menampilkan daftar bucket dari semua wilayah</system:String>
 	<system:String x:Key="Messages.EnterCompany">Masukkan perusahaan</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Masukan Hostname atau IP address</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Masukkan ruang nama</system:String>
@@ -45,6 +51,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Harap periksa apakah jalur {0} ada atau apakah akses sudah diberikan.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Otorisasi atau otentikasi gagal. Apakah Anda ingin mengautentikasi ulang?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Kuota unduhan telah terlampaui. Batasan unduhan adalah kebijakan {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Server sedang sibuk. Silakan coba lagi nanti.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Metode koneksi ke penyimpanan jarak jauh telah berubah. Anda harus masuk lagi.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Otorisasi atau otentikasi gagal. Apakah Anda ingin mengautentikasi ulang? (Jika masih gagal, hapus drive dan buat ulang.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Autentikasi gagal. Cek akun anda (kata sandi).</system:String>
@@ -72,6 +79,12 @@
 	<system:String x:Key="Messages.License.Expired">Lisensi Anda telah kedaluwarsa. Anda perlu mengunduh versi baru. Tekan OK untuk upgrade.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive tidak dapat memvalidasi lisensi Anda.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">Hingga 8 drive dapat dibuat di versi saat ini</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Menerima semua node dari MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Proses ini mungkin memakan waktu lama. Mohon tunggu.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Menunggu server</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Percobaan ulang {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Menerima daftar berkas {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Menerima perubahan {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Jalur folder mount point hanya tersedia pada folder kosong dibagian volume NTFS dasar atau dinamis.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Untuk menetapkan folder, opsi publik Disk Lokal diperlukan</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Driver perangkat tidak diinstal pada sistem Anda. Anda perlu menginstal ulang RaiDrive.</system:String>
@@ -95,6 +108,8 @@
 	<system:String x:Key="Messages.Service.Alive">Tekan OK untuk memulai ulang RaiDrive.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Bagaimana kalau kita mulai dengan RaiDrive?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">Layanan RaiDrive dihentikan</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Berkas yang belum diunggah ke drive: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Tidak dapat memeriksa apakah ada berkas yang belum diunggah ke drive</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Gagal masuk.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Sedang masuk. Mohon tunggu sebentar.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Tidak dapat terhubung ke server masuk.</system:String>
@@ -117,6 +132,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Anda bisa tingkatkan ke versi terbaru</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Anda bisa tingkatkan ke versi {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Anda sudah di versi yang terbaru</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} berkas tidak tersimpan ke drive</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 berkas tidak tersimpan ke drive</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Salin berkas ke drive lain (misalnya disk lokal). Di dalam drive ini, berkas tidak dapat diganti namanya atau dipindahkan. Perubahan akan hilang saat drive diputuskan.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Klik ikon RaiDrive di taskbar untuk melihat daftar ini lagi.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Jika diputuskan, perubahan yang belum disimpan akan hilang secara permanen. Salin berkas ke drive lain terlebih dahulu. Tetap putuskan drive?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Label volume tidak dapat berisi karakter berikut:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Jangan gunakan nama yang dicadangkan berikut ini:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Mohon tunggu sebentar</system:String>
@@ -135,8 +155,13 @@
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Putuskan sambungan setelah waktu idle</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Jalur Duplikat</system:String>
 	<system:String x:Key="Phrases.FileInUse">Berkas yang sedang digunakan: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Berkas yang sedang digunakan: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">Kunci File WebDAV</system:String>
 	<system:String x:Key="Phrases.FilePreview">Tampilkan pratinjau file</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Terbuka</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Diubah, belum diunggah</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Mengunggah</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Menunggu unggahan</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Pantau proses saat mengakses file</system:String>
 	<system:String x:Key="Phrases.FolderUrl">URL folder</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">URL folder atau ID</system:String>
@@ -253,6 +278,7 @@
 	<system:String x:Key="Words.Hide">Sembunyikan</system:String>
 	<system:String x:Key="Words.IdleTime">Waktu idle</system:String>
 	<system:String x:Key="Words.Import">Impor</system:String>
+	<system:String x:Key="Words.Jurisdiction">Yurisdiksi</system:String>
 	<system:String x:Key="Words.Key">Kunci</system:String>
 	<system:String x:Key="Words.Language">Bahasa</system:String>
 	<system:String x:Key="Words.License">Lisensi</system:String>
@@ -283,6 +309,7 @@
 	<system:String x:Key="Words.PrivateKey">Kunci Privat</system:String>
 	<system:String x:Key="Words.Processed">Diproses</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Pemantau proses</system:String>
+	<system:String x:Key="Words.Uploaded">Terunggah</system:String>
 	<system:String x:Key="Words.Product">Produk</system:String>
 	<system:String x:Key="Words.Products">Produk</system:String>
 	<system:String x:Key="Words.Progress">Kemajuan</system:String>

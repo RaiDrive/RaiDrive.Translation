@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.nl.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>RemboIII</system:String>
 		<system:String>Paultje52</system:String>
@@ -22,6 +26,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Toegangssleutel ID invoeren</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Voer account-ID in</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Voer een bucketnaam in</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Selecteer het eindpunt van de bucket</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Dit eindpunt toont de buckets van alle regio's</system:String>
 	<system:String x:Key="Messages.EnterCompany">Voer een bedrijf in</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Voer een hostnaam of IP-adres in</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Voer een naamruimte in</system:String>
@@ -45,6 +51,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Controleer of het pad{0} bestaat en controleer je toegangsrechten.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Autorisatie mislukt. Wil je het nog eens proberen?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Het downloadlimiet is overschreden. Downloadbeperkingen zijn het beleid van {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">De server is bezet. Probeer het later opnieuw.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">De verbindingsmethode met de externe opslag is gewijzigd. Meld je opnieuw aan.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Autorisatie mislukt. Wil je het nog eens proberen? (als het weer mislukt, verwijder dan de schijf en voeg deze opnieuw toe.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Verificatie mislukt. Controleer je gebruikersnaam en wachtwoord.</system:String>
@@ -72,6 +79,12 @@
 	<system:String x:Key="Messages.License.Expired">Je licentie is verlopen. Druk op ‘OK’ om te opwaarderen naar de nieuwste versie.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive kan je licentie niet controleren.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">In de huidige versie kunnen maximaal 8 schijven worden aangemaakt</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Alle knooppunten worden van MEGA ontvangen.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Dit kan lang duren. Even geduld a.u.b.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Wachten op de server</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Nieuwe poging {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Bestandslijst wordt ontvangen {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Wijzigingen worden ontvangen {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Mount point-directorypaden kunnen alleen worden gebruikt met lege mappen op basis- of dynamische NTFS-volumes.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Om een ​​map toe te wijzen, is de openbare optie Lokale schijf vereist</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Het stuurprogramma is niet geladen. Installeer RaiDrive opnieuw.</system:String>
@@ -95,6 +108,8 @@
 	<system:String x:Key="Messages.Service.Alive">Druk op OK om RaiDrive opnieuw te starten.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Zullen we aan de slag gaan met RaiDrive?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">RaiDrive dienst is onderbroken.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Bestanden die nog niet naar de schijf zijn geüpload: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Kan niet controleren of er bestanden zijn die nog niet naar de schijf zijn geüpload</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Aanmelden is mislukt.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Bezig met aanmelden. Even geduld.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Kan geen verbinding maken met de aanmeldserver.</system:String>
@@ -117,6 +132,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Je kunt opwaarderen naar een nieuwere versie</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Je kunt opwaarderen naar versie {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Je gebruikt de nieuwste versie</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} bestanden zijn niet op de schijf opgeslagen</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 bestand is niet op de schijf opgeslagen</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Kopieer de bestanden naar een andere schijf (bijvoorbeeld een lokale schijf). Binnen deze schijf kunnen de bestanden niet worden hernoemd of verplaatst. De wijzigingen gaan verloren wanneer de verbinding met de schijf wordt verbroken.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Klik op het RaiDrive-pictogram op de taakbalk om deze lijst opnieuw te bekijken.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Als de verbinding wordt verbroken, gaan de niet-opgeslagen wijzigingen definitief verloren. Kopieer de bestanden eerst naar een andere schijf. Verbinding toch verbreken?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">De naam mag niet het volgende karakter bevatten:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">De volgende namen zijn al gereserveerd en niet bruikbaar:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Even geduld a.u.b.</system:String>
@@ -134,9 +154,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">Stuurprogramma</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Verbinding verbreken na inactiviteit</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Dubbel pad</system:String>
-	<system:String x:Key="Phrases.FileInUse">Bestand(en) in gebruik: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">Bestanden in gebruik: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Bestand in gebruik: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV bestandsvergrendeling</system:String>
 	<system:String x:Key="Phrases.FilePreview">Bestandsvoorbeeld weergeven</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Geopend</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Gewijzigd, nog niet geüpload</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Bezig met uploaden</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Wacht op uploaden</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Procestoegang tot bestanden monitoren</system:String>
 	<system:String x:Key="Phrases.FolderUrl">Map-URL</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">Map-URL of ID</system:String>
@@ -253,6 +278,7 @@
 	<system:String x:Key="Words.Hide">Verbergen</system:String>
 	<system:String x:Key="Words.IdleTime">Inactieve tijd</system:String>
 	<system:String x:Key="Words.Import">Importeren</system:String>
+	<system:String x:Key="Words.Jurisdiction">Jurisdictie</system:String>
 	<system:String x:Key="Words.Key">Sleutel</system:String>
 	<system:String x:Key="Words.Language">Taal</system:String>
 	<system:String x:Key="Words.License">Licentie</system:String>
@@ -283,6 +309,7 @@
 	<system:String x:Key="Words.PrivateKey">Privésleutel</system:String>
 	<system:String x:Key="Words.Processed">Verwerkt</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Procesmonitor</system:String>
+	<system:String x:Key="Words.Uploaded">Geüpload</system:String>
 	<system:String x:Key="Words.Product">Product</system:String>
 	<system:String x:Key="Words.Products">Producten</system:String>
 	<system:String x:Key="Words.Progress">Voortgang</system:String>

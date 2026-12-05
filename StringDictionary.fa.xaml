@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.fa.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>Highdeger</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">لطفاً شناسه کلید دسترسی را وارد کنید</system:String>
 	<system:String x:Key="Messages.EnterAccountID">لطفا شناسه حساب را وارد کنید</system:String>
 	<system:String x:Key="Messages.EnterBucketName">لطفا نام Bucket را وارد کنید</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">لطفا نقطه پایانی Bucket را انتخاب کنید</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">این نقطه پایانی فهرست Bucket همه مناطق را نشان می‌دهد</system:String>
 	<system:String x:Key="Messages.EnterCompany">لطفا یک شرکت وارد کنید</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">لطفا یک نام هاست یا یک آی پی وارد کنید</system:String>
 	<system:String x:Key="Messages.EnterNamespace">لطفاً یک فضای نام وارد کنید</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">لطفا بررسی کنید که این مسیر {0} وجود دارد یا به آن دسترسی داریم یا خیر</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">احراز هویت با مشکل انجام شد، می خواهید دوباره انجام دهید؟</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">سهمیه دانلود بالاتر از حد مجاز رفت، محدودیت دانلود از طرف سیاست های {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">سرور مشغول است. لطفا بعدا دوباره تلاش کنید.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">روش اتصال به درایو ریموت تغییر کرده، شما باید دوباره وارد حساب کاربری خود شوید</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">احراز هویت با مشکل مواجه شد، می خواهید دوباره انجام دهید؟ اگر مشکل دوباره پیش آمد، درایو را حذف و دوباره ایجاد کنید</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">اشکال در احراز هویت، لطفا نام کاربری و رمز عبور را بررسی کنید</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">اعتبار لایسنس شما منقضی شده، باید نسخه جدید تر را دانلود کنید. دکمه تایید را برای آپدیت فشار دهید</system:String>
 	<system:String x:Key="Messages.License.NotReady">برنامه نمی تواند اعتبار لایسنس را تایید کند</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">حداکثر تا 8 درایو در این نسخه می توان ایجاد کرد</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">در حال دریافت همه گره‌ها از MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">این کار ممکن است زمان زیادی طول بکشد. لطفا صبر کنید.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">در انتظار سرور</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">تلاش دوباره {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 در حال دریافت فهرست فایل‌ها {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 در حال دریافت تغییرات {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">مسیرهای پوشه Mount point فقط در پوشه های خالی با حجم پایه یا پویا NTFS در دسترس هستند.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">برای اختصاص یک پوشه ، گزینه عمومی دیسک محلی مورد نیاز است</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">درایور لازم روی سیستم نصب نشده، باید برنامه رای-درایو را دوباره نصب کنید</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">برای راه‌اندازی دوباره RaiDrive، تایید را بزنید.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">آیا باید با RaiDrive شروع کنیم؟</system:String>
 	<system:String x:Key="Messages.Service.Stoped">سرویس مربوط به برنامه بسته شده است</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">فایل‌هایی که هنوز در درایو بارگذاری نشده‌اند: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">بررسی وجود فایل‌های هنوز بارگذاری‌نشده در درایو ممکن نبود</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">ورود ناموفق بود.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">در حال ورود. لطفاً کمی صبر کنید.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">اتصال به سرور ورود ممکن نشد.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">می توانید به نسخه جدید بروز رسانی کنید</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">می توانید به این نسخه بروز رسانی کنید: {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">شما از آخرین نسخه استفاده می کنید</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} فایل در درایو ذخیره نشد</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 فایل در درایو ذخیره نشد</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">فایل‌ها را در درایو دیگری (مثلاً دیسک محلی) کپی کنید. در این درایو نمی‌توان نام فایل‌ها را تغییر داد یا آن‌ها را جابه‌جا کرد. با قطع اتصال درایو، تغییرات از بین می‌روند.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">برای دیدن دوباره این فهرست، روی آیکون RaiDrive در نوار فعالیت‌ها کلیک کنید.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">با قطع اتصال، تغییرات ذخیره‌نشده برای همیشه از بین می‌روند. ابتدا فایل‌ها را در درایو دیگری کپی کنید. آیا با این حال می‌خواهید اتصال درایو را قطع کنید؟</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">نام درایو نباید شامل کاراکترهای زیر باشد</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">از این اسامی رزرو شده استفاده نکنید</system:String>
 	<system:String x:Key="Messages.WaitForMoment">لطفا یک لحظه صبر کنید</system:String>
@@ -133,9 +153,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">درایور دستگاه</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">قطع اتصال بعد از زمان بیکاری</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">مسیر تکراری</system:String>
-	<system:String x:Key="Phrases.FileInUse">فایل(های) در حال استفاده: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">فایل‌های در حال استفاده: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">فایل در حال استفاده: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">قفل فایل WebDAV</system:String>
 	<system:String x:Key="Phrases.FilePreview">پیش نمایش فایل</system:String>
+	<system:String x:Key="Phrases.FileState.Open">باز</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">تغییر یافته، هنوز بارگذاری نشده</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">در حال بارگذاری</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">در انتظار بارگذاری</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">نظارت بر دسترسی فرآیند به فایل ها</system:String>
 	<system:String x:Key="Phrases.FolderUrl">URL پوشه</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">URL پوشه یا شناسه</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">پنهان شدن</system:String>
 	<system:String x:Key="Words.IdleTime">زمان بیکاری</system:String>
 	<system:String x:Key="Words.Import">وارد کردن</system:String>
+	<system:String x:Key="Words.Jurisdiction">حوزه قضایی</system:String>
 	<system:String x:Key="Words.Key">کلید</system:String>
 	<system:String x:Key="Words.Language">زبان</system:String>
 	<system:String x:Key="Words.License">لایسنس</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">کلید خصوصی</system:String>
 	<system:String x:Key="Words.Processed">پردازش شده</system:String>
 	<system:String x:Key="Words.ProcessMonitor">پایش فرآیند</system:String>
+	<system:String x:Key="Words.Uploaded">بارگذاری شد</system:String>
 	<system:String x:Key="Words.Product">محصول</system:String>
 	<system:String x:Key="Words.Products">محصولات</system:String>
 	<system:String x:Key="Words.Progress">پیشروی</system:String>

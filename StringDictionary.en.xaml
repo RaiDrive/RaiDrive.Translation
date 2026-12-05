@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.en.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>RaiDrive</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Please enter Access Key ID</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Please enter Account ID</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Please enter a bucket name</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Please select the bucket's endpoint</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">This endpoint lists the buckets of all regions</system:String>
 	<system:String x:Key="Messages.EnterCompany">Please enter a company</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Please enter a hostname or IP address</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Please enter a namespace</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Please check if the path{0} exists or if access is granted.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Authorization or authentication failed. Would you like to re-authenticate?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">The download quota has been exceeded. Download restrictions are the policy of {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">The server is busy. Please try again later.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">The connection method to the remote storage has changed. You need to sign in again.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Authorization or authentication failed. Would you like to re-authenticate? (If it still fails, delete the drive and recreate it.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Authentication failed. Please check your account (password).</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">Your license has been expired. You need to download the new version. Press OK to upgrade.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive cannot validate your license.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">Up to 8 drives can be created in the current version</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Receiving all nodes from MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">This may take a long time. Please wait.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Waiting for the server</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Retry {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Receiving file list {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Receiving changes {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Mount point folder paths are available only on empty folders on basic or dynamic NTFS volumes.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">The Public option of Local Disk is required to mount to folder</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Device driver is not installed on your system. You need to reinstall RaiDrive.</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">Press OK to restart RaiDrive.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Shall we get started with RaiDrive?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">RaiDrive Service was stopped.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Files not yet uploaded to the drive: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Could not check for files not yet uploaded to the drive</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Sign-in failed.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Signing in. Please wait a moment.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Could not connect to the sign-in server.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">You can upgrade to the new version</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">You can upgrade to the version {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">You are using the latest version</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} files were not saved to the drive</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 file was not saved to the drive</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Copy the files to another drive (for example, a local disk). They cannot be renamed or moved within this drive. The changes will be lost when the drive is disconnected.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Click the RaiDrive icon on the taskbar to see this list again.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Disconnecting will permanently lose the unsaved changes. Copy the files to another drive first. Disconnect anyway?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">A volume label can't contain any of the following characters:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Do not use the following reserved names:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Please wait for a moment</system:String>
@@ -133,9 +153,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">Device driver</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Disconnect after idle time</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Duplicated Path</system:String>
-	<system:String x:Key="Phrases.FileInUse">File(s) In Use: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">Files In Use: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">File In Use: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV File Lock</system:String>
 	<system:String x:Key="Phrases.FilePreview">File preview</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Open</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Modified, not yet uploaded</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Uploading</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Waiting to upload</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Monitor process access to files</system:String>
 	<system:String x:Key="Phrases.FolderUrl">folder URL</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">folder URL or ID</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">Hide</system:String>
 	<system:String x:Key="Words.IdleTime">Idle time</system:String>
 	<system:String x:Key="Words.Import">Import</system:String>
+	<system:String x:Key="Words.Jurisdiction">Jurisdiction</system:String>
 	<system:String x:Key="Words.Key">Key</system:String>
 	<system:String x:Key="Words.Language">Language</system:String>
 	<system:String x:Key="Words.License">License</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">Private Key</system:String>
 	<system:String x:Key="Words.Processed">Processed</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Process Monitor</system:String>
+	<system:String x:Key="Words.Uploaded">Uploaded</system:String>
 	<system:String x:Key="Words.Product">Product</system:String>
 	<system:String x:Key="Words.Products">Products</system:String>
 	<system:String x:Key="Words.Progress">Progress</system:String>

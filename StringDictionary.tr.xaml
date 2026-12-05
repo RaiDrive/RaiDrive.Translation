@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.tr.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>ilkmon</system:String>
 		<system:String>muratozerce</system:String>
@@ -22,6 +26,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Lütfen Access Key ID'nizi giriniz.</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Lütfen Hesap Kimliğini girin</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Lütfen bir Bucket adı girin</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Lütfen Bucket'ın uç noktasını seçin</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Bu uç nokta tüm bölgelerin Bucket'larını listeler</system:String>
 	<system:String x:Key="Messages.EnterCompany">Lütfen bir şirket girin</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Lütfen Ip yada host adresini giriniz</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Lütfen bir ad alanı girin</system:String>
@@ -45,6 +51,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Lütfen dosya yolunun{0} geçerli olduğunu ve erişim yetkinizi kontrol ediniz.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Kimlik doğrulama başarısız oldu. Tekrar denemek ister misiniz?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">İndirme kotasına ulaşıldı. indirme kısıtlaması kuralları: {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Sunucu meşgul. Lütfen daha sonra tekrar deneyin.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Uzak sürücüye bağlantı metodu değiştirildi.Tekrar giriş yapmanız gerekmekte.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Kimlik doğrulama başarısız oldu. Tekrar denemek ister misiniz? (Eğer hata almaya devam ediyorsanız, lütfen sürücüyü kaldırıp tekrar oluşturunuz.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Kimlik doğrulaması başarısız oldu. Lütfen bilgilerinizi kontrol ediniz.(Şifre).</system:String>
@@ -72,6 +79,12 @@
 	<system:String x:Key="Messages.License.Expired">Lisansınızın süresi dolmuş. Yenilemek ister misiniz?</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive lisansınızı onaylayamadı.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">Bu versiyon 8 sürücüye kadar destek vermektedir.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">MEGA'dan tüm düğümler alınıyor.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Bu işlem uzun sürebilir. Lütfen bekleyin.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Sunucu bekleniyor</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Tekrar deneme {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Dosya listesi alınıyor {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Değişiklikler alınıyor {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Bağlama noktası klasör yolları yalnızca temel veya dinamik NTFS birimlerindeki boş klasörlerde kullanılabilir.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Klasöre bağlamak için Yerel Diskin herkese açık seçeneği seçilmelidir</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">RaiDrive sürücüsü bilgisayarınızda bulunamadı. RaiDrive'ı tekrar kurmanız gerekmekte.</system:String>
@@ -95,6 +108,8 @@
 	<system:String x:Key="Messages.Service.Alive">RaiDrive'ı yeniden başlatmak için Tamam'a basın.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">RaiDrive'a başlayalım mı?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">RaiDrive Servisi durdu.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Sürücüye henüz yüklenmemiş dosyalar: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Sürücüye henüz yüklenmemiş dosya olup olmadığı denetlenemedi</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Oturum açılamadı.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Oturum açılıyor. Lütfen biraz bekleyin.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Oturum açma sunucusuna bağlanılamadı.</system:String>
@@ -117,6 +132,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Ugulamanızı daha yeni bir versiyona güncelleyebilirsiniz.</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Uygulamanızı {0} versiyona güncelleyebilirsiniz.</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Uygulama versiyonunuz güncel.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} dosya sürücüye kaydedilmedi</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 dosya sürücüye kaydedilmedi</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Dosyaları başka bir sürücüye (örneğin yerel bir diske) kopyalayınız. Bu sürücü içinde dosyalar yeniden adlandırılamaz veya taşınamaz. Sürücünün bağlantısı kesildiğinde değişiklikler kaybolur.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Bu listeyi yeniden görmek için görev çubuğundaki RaiDrive simgesine tıklayınız.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Bağlantı kesildiğinde kaydedilmemiş değişiklikler kalıcı olarak kaybolur. Önce dosyaları başka bir sürücüye kopyalayınız. Yine de bağlantıyı kesmek istiyor musunuz?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Sürücü isminde kullanılamayan karakterler:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Bu isimler rezerve olduğundan kullanmamalısınız:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Lütfen bir dakika bekleyin</system:String>
@@ -134,9 +154,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">Aygıt sürücüsü</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Boşta kalma süresinden sonra bağlantıyı kes</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Yinelenen dosya yolu</system:String>
-	<system:String x:Key="Phrases.FileInUse">Kullanımdaki Dosya(lar): {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">Kullanımdaki Dosyalar: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Kullanımdaki Dosya: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV Dosya Kilidi</system:String>
 	<system:String x:Key="Phrases.FilePreview">Dosyayı önizle</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Açık</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Değiştirildi, henüz yüklenmedi</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Yükleniyor</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Yükleme bekleniyor</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Dosyalara işlem erişimini izle</system:String>
 	<system:String x:Key="Phrases.FolderUrl">klasör URL'i</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">klasör URL'i veya ID'si</system:String>
@@ -253,6 +278,7 @@
 	<system:String x:Key="Words.Hide">Gizle</system:String>
 	<system:String x:Key="Words.IdleTime">Boşta süre</system:String>
 	<system:String x:Key="Words.Import">İçe aktarmak</system:String>
+	<system:String x:Key="Words.Jurisdiction">Yargı bölgesi</system:String>
 	<system:String x:Key="Words.Key">Anahtar</system:String>
 	<system:String x:Key="Words.Language">Dil</system:String>
 	<system:String x:Key="Words.License">Lisanslar</system:String>
@@ -283,6 +309,7 @@
 	<system:String x:Key="Words.PrivateKey">Özel anahtar</system:String>
 	<system:String x:Key="Words.Processed">Tamamlanan</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Süreç İzleme</system:String>
+	<system:String x:Key="Words.Uploaded">Yüklendi</system:String>
 	<system:String x:Key="Words.Product">Ürün</system:String>
 	<system:String x:Key="Words.Products">Ürünler</system:String>
 	<system:String x:Key="Words.Progress">İlerleme</system:String>

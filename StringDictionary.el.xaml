@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.el.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>SQLtattoo</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Παρακαλώ καταχωρίστε Αναγνωριστικό κλειδιού πρόσβασης</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Εισαγάγετε το αναγνωριστικό λογαριασμού</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Εισαγάγετε ένα όνομα Bucket</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Επιλέξτε το τελικό σημείο του Bucket</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">Αυτό το τελικό σημείο εμφανίζει τα Bucket όλων των περιοχών</system:String>
 	<system:String x:Key="Messages.EnterCompany">Εισαγάγετε μια εταιρεία</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Καταχωρίστε ένα όνομα υπολογιστή ή διεύθυνση IP</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Εισαγάγετε έναν χώρο ονομάτων</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Ελέγξτε εάν υπάρχει η διαδρομή {0} ή εάν έχει παραχωρηθεί πρόσβαση.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Η εξουσιοδότηση ή ο έλεγχος ταυτότητας απέτυχαν. Θα θέλατε να επαληθεύσετε ξανά την ταυτότητά σας?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Υπέρβαση της ποσόστωσης λήψης. Οι περιορισμοί λήψης είναι η πολιτική του {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Ο διακομιστής είναι απασχολημένος. Δοκιμάστε ξανά αργότερα.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Η μέθοδος σύνδεσης στο απομακρυσμένο αποθηκευτικό χώρο άλλαξε. Πρέπει να συνδεθείτε ξανά.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Η εξουσιοδότηση ή ο έλεγχος ταυτότητας απέτυχαν. Θέλετε να επαληθεύσετε ξανά την ταυτότητά σας; (Εάν εξακολουθεί να αποτυγχάνει, διαγράψτε τη μονάδα και δημιουργήστε την ξανά.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Η ταυτοποίηση απέτυχε. Ελέγξτε τον λογαριασμό σας (κωδικός πρόσβασης).</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">Η άδειά σας έχει λήξει. Πρέπει να κάνετε λήψη της νέας έκδοσης. Πατήστε OK για αναβάθμιση.</system:String>
 	<system:String x:Key="Messages.License.NotReady">Το RaiDrive δεν μπορεί να επικυρώσει την άδειά σας.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">Μπορούν να δημιουργηθούν μέχρι και 8 μονάδες στην τρέχουσα έκδοση</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Λήψη όλων των κόμβων από το MEGA.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">Αυτό μπορεί να διαρκέσει πολύ. Περιμένετε.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Αναμονή για τον διακομιστή</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Επανάληψη {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Λήψη λίστας αρχείων {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Λήψη αλλαγών {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Οι διαδρομές φακέλων σημείου προσάρτησης είναι διαθέσιμες μόνο σε κενούς φακέλους σε βασικούς ή δυναμικούς τόμους NTFS.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Για προσάρτηση σε φάκελο, απαιτείται η επιλογή &quot;Δημόσιο&quot; του Τοπικού δίσκου</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Το πρόγραμμα οδήγησης συσκευής δεν είναι εγκατεστημένο στο σύστημά σας. Πρέπει να εγκαταστήσετε ξανά το RaiDrive.</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">Πατήστε OK για επανεκκίνηση του RaiDrive.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Θα ξεκινήσουμε με το RaiDrive;</system:String>
 	<system:String x:Key="Messages.Service.Stoped">Η υπηρεσία του RaiDrive σταμάτησε.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Αρχεία που δεν έχουν μεταφορτωθεί ακόμη στη μονάδα δίσκου: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Δεν ήταν δυνατός ο έλεγχος για αρχεία που δεν έχουν μεταφορτωθεί ακόμη στη μονάδα δίσκου</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Η σύνδεση απέτυχε.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Γίνεται σύνδεση. Περιμένετε λίγο.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Δεν ήταν δυνατή η σύνδεση με τον διακομιστή σύνδεσης.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Μπορείτε να αναβαθμίσετε στην νέα έκδοση</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Μπορείτε να αναβαθμίσετε στην έκδοση {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Χρησιμοποιείτε ήδη την τελευταία έκδοση</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} αρχεία δεν αποθηκεύτηκαν στη μονάδα δίσκου</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 αρχείο δεν αποθηκεύτηκε στη μονάδα δίσκου</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Αντιγράψτε τα αρχεία σε άλλη μονάδα δίσκου (π.χ. σε τοπικό δίσκο). Μέσα σε αυτή τη μονάδα δίσκου τα αρχεία δεν μπορούν να μετονομαστούν ούτε να μετακινηθούν. Οι αλλαγές θα χαθούν όταν αποσυνδεθεί η μονάδα δίσκου.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Κάντε κλικ στο εικονίδιο του RaiDrive στη γραμμή εργασιών για να δείτε ξανά αυτήν τη λίστα.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Με την αποσύνδεση, οι μη αποθηκευμένες αλλαγές θα χαθούν οριστικά. Αντιγράψτε πρώτα τα αρχεία σε άλλη μονάδα δίσκου. Θέλετε να αποσυνδέσετε τη μονάδα δίσκου παρόλα αυτά;</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Μια ετικέτα τόμου δεν μπορεί να περιέχει κανέναν από τους παρακάτω χαρακτήρες:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Μην χρησιμοποιείτε τα παρακάτω αποκλειστικά ονόματα:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Περιμένετε λίγο</system:String>
@@ -133,9 +153,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">Πρόγραμμα οδήγησης συσκευής</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Αποσύνδεση μετά το χρόνο αδράνειας</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Διπλοεγγεγραμμένη διαδρομή</system:String>
-	<system:String x:Key="Phrases.FileInUse">Αρχείο(α) σε χρήση: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">Αρχεία σε χρήση: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Αρχείο σε χρήση: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV κλείδωμα αρχείου</system:String>
 	<system:String x:Key="Phrases.FilePreview">Προεπισκόπηση αρχείου</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Ανοιχτό</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Τροποποιημένο, δεν έχει μεταφορτωθεί ακόμη</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Μεταφόρτωση σε εξέλιξη</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Αναμονή για μεταφόρτωση</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Παρακολούθηση της πρόσβασης στα αρχεία</system:String>
 	<system:String x:Key="Phrases.FolderUrl">URL διεύθυνση του φακέλου</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">URL διεύθυνση ή ID του φακέλου</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">Απόκρυψη</system:String>
 	<system:String x:Key="Words.IdleTime">Ώρα αδράνειας</system:String>
 	<system:String x:Key="Words.Import">Εισαγωγή</system:String>
+	<system:String x:Key="Words.Jurisdiction">Δικαιοδοσία</system:String>
 	<system:String x:Key="Words.Key">Κλειδί</system:String>
 	<system:String x:Key="Words.Language">Γλώσσα</system:String>
 	<system:String x:Key="Words.License">Άδεια</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">Ιδιωτικό κλειδί</system:String>
 	<system:String x:Key="Words.Processed">Επεξεργασμένο</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Παρακολούθηση Διεργασιών</system:String>
+	<system:String x:Key="Words.Uploaded">Μεταφορτώθηκε</system:String>
 	<system:String x:Key="Words.Product">Προϊόν</system:String>
 	<system:String x:Key="Words.Products">Προϊόντα</system:String>
 	<system:String x:Key="Words.Progress">Πρόοδος</system:String>

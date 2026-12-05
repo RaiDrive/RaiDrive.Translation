@@ -1,6 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
+	<ResourceDictionary.MergedDictionaries>
+		<ResourceDictionary Source="Places/Places.et.xaml" />
+	</ResourceDictionary.MergedDictionaries>
+
 	<x:Array x:Key="Contributors" Type="system:String">
 		<system:String>RaiDrive</system:String>
 	</x:Array>
@@ -21,6 +25,8 @@
 	<system:String x:Key="Messages.EnterAccessKeyID">Sisestage Access Key ID</system:String>
 	<system:String x:Key="Messages.EnterAccountID">Sisestage konto ID</system:String>
 	<system:String x:Key="Messages.EnterBucketName">Sisestage bucket'i nimi</system:String>
+	<system:String x:Key="Messages.SelectBucketEndpoint">Valige bucket'i lõpp-punkt</system:String>
+	<system:String x:Key="Messages.EndpointListsAllBuckets">See lõpp-punkt loetleb kõigi regioonide bucket'id</system:String>
 	<system:String x:Key="Messages.EnterCompany">Sisestage ettevõte</system:String>
 	<system:String x:Key="Messages.EnterIPAddress">Sisestage hostinimi või IP-aadress</system:String>
 	<system:String x:Key="Messages.EnterNamespace">Sisestage nimeruum</system:String>
@@ -44,6 +50,7 @@
 	<system:String x:Key="Messages.Error.MethodNotAllowed">Kontrollige, kas asukoht{0} on olemas või kas juurdepääs on lubatud.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveAuth">Autoriseerimine või autentimine ebaõnnestus. Kas soovite uuesti autentida?</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveLimit">Allalaadimiskvoot on ületatud. Allalaadimispiirangud kehtestab {0}.</system:String>
+	<system:String x:Key="Messages.Error.RemoteDriveRateLimit">Server on hõivatud. Proovige hiljem uuesti.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveRemake">Kaugsalvestusega ühendumise viis on muutunud. Peate uuesti sisse logima.</system:String>
 	<system:String x:Key="Messages.Error.RemoteDriveWantRelogin">Autoriseerimine või autentimine ebaõnnestus. Kas soovite uuesti autentida? (Kui see endiselt ebaõnnestub, kustutage ketas ja looge see uuesti.)</system:String>
 	<system:String x:Key="Messages.Error.Unauthorized">Autentimine ebaõnnestus. Kontrollige oma kontot (parooli).</system:String>
@@ -71,6 +78,12 @@
 	<system:String x:Key="Messages.License.Expired">Teie litsents on aegunud. Peate laadima alla uue versiooni. Uuendamiseks vajutage OK.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive ei saa teie litsentsi kinnitada.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">Praeguses versioonis saab luua kuni 8 ketast</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc1">Kõigi sõlmede vastuvõtmine MEGA-st.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Desc2">See võib võtta kaua aega. Palun oodake.</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.WaitingServer">Serveri ootamine</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.Retry">Uus katse {0}/{1}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingList">1/2 Failide loendi vastuvõtmine {0}</system:String>
+	<system:String x:Key="Messages.Mega.FetchAllNodes.ReceivingChanges">2/2 Muudatuste vastuvõtmine {0}</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Condition">Haakepunkti kausta asukohad on saadaval ainult tühjades kaustades põhilistel või dünaamilistel NTFS-köidetel.</system:String>
 	<system:String x:Key="Messages.MountPointFolder.Mandatory">Kausta haakimiseks on nõutav kohaliku ketta valik „Avalik“</system:String>
 	<system:String x:Key="Messages.NotReadyDriver">Teie süsteemi ei ole paigaldatud seadme draiverit. Peate RaiDrive'i uuesti paigaldama.</system:String>
@@ -94,6 +107,8 @@
 	<system:String x:Key="Messages.Service.Alive">Vajutage OK RaiDrive'i taaskäivitamiseks.</system:String>
 	<system:String x:Key="Messages.Service.GetStarted">Kas alustame RaiDrive'iga?</system:String>
 	<system:String x:Key="Messages.Service.Stoped">RaiDrive'i teenus peatati.</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.UploadBusy">Kettale veel üles laadimata failid: {0}</system:String>
+	<system:String x:Key="Messages.ShutdownBlock.NoResponse">Ei õnnestunud kontrollida, kas on kettale veel üles laadimata faile</system:String>
 	<system:String x:Key="Messages.SignIn.Failed">Sisselogimine ebaõnnestus.</system:String>
 	<system:String x:Key="Messages.SignIn.Processing">Sisselogimine. Palun oodake hetk.</system:String>
 	<system:String x:Key="Messages.SignIn.ServerFailed">Sisselogimisserveriga ei õnnestunud ühendust luua.</system:String>
@@ -116,6 +131,11 @@
 	<system:String x:Key="Messages.Upgrade.New">Saate uuendada uuele versioonile</system:String>
 	<system:String x:Key="Messages.Upgrade.NewVersion">Saate uuendada versioonile {0}</system:String>
 	<system:String x:Key="Messages.Upgrade.Uptodate">Kasutate uusimat versiooni</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title">{0} faili ei ole kettale salvestatud</system:String>
+	<system:String x:Key="Messages.UploadFailed.Title.One">1 fail ei ole kettale salvestatud</system:String>
+	<system:String x:Key="Messages.UploadFailed.Guide">Kopeerige failid teisele kettale (nt kohalikule kettale). Selle ketta piires ei saa faile ümber nimetada ega teisaldada. Ketta ühenduse katkestamisel lähevad muudatused kaotsi.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Selle loendi uuesti nägemiseks klõpsake tegumiribal RaiDrive'i ikooni.</system:String>
+	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Ühenduse katkestamisel lähevad salvestamata muudatused jäädavalt kaotsi. Kõigepealt kopeerige failid teisele kettale. Kas soovite ühenduse siiski katkestada?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Ketta nimi ei tohi sisaldada järgmisi märke:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Ärge kasutage järgmisi reserveeritud nimesid:</system:String>
 	<system:String x:Key="Messages.WaitForMoment">Palun oodake hetk</system:String>
@@ -133,9 +153,14 @@
 	<system:String x:Key="Phrases.DeviceDriver">Seadme draiver</system:String>
 	<system:String x:Key="Phrases.DisconnectAfterIdleTime">Katkesta ühendus pärast jõudeaega</system:String>
 	<system:String x:Key="Phrases.DuplicatedPath">Korduv asukoht</system:String>
-	<system:String x:Key="Phrases.FileInUse">Fail(id) kasutuses: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse">Kasutuses olevad failid: {0}</system:String>
+	<system:String x:Key="Phrases.FileInUse.One">Kasutuses olev fail: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">WebDAV faililukk</system:String>
 	<system:String x:Key="Phrases.FilePreview">Kuva faili eelvaade</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Avatud</system:String>
+	<system:String x:Key="Phrases.FileState.Modified">Muudetud, veel üles laadimata</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Laaditakse üles</system:String>
+	<system:String x:Key="Phrases.FileState.UploadPending">Ootab üleslaadimist</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Jälgi protsesside failijuurdepääsu</system:String>
 	<system:String x:Key="Phrases.FolderUrl">kausta URL</system:String>
 	<system:String x:Key="Phrases.FolderUrlID">kausta URL või ID</system:String>
@@ -252,6 +277,7 @@
 	<system:String x:Key="Words.Hide">Peida</system:String>
 	<system:String x:Key="Words.IdleTime">Jõudeaeg</system:String>
 	<system:String x:Key="Words.Import">Impordi</system:String>
+	<system:String x:Key="Words.Jurisdiction">Jurisdiktsioon</system:String>
 	<system:String x:Key="Words.Key">Võti</system:String>
 	<system:String x:Key="Words.Language">Keel</system:String>
 	<system:String x:Key="Words.License">Litsents</system:String>
@@ -282,6 +308,7 @@
 	<system:String x:Key="Words.PrivateKey">Privaatvõti</system:String>
 	<system:String x:Key="Words.Processed">Töödeldud</system:String>
 	<system:String x:Key="Words.ProcessMonitor">Protsessimonitor</system:String>
+	<system:String x:Key="Words.Uploaded">Üles laaditud</system:String>
 	<system:String x:Key="Words.Product">Toode</system:String>
 	<system:String x:Key="Words.Products">Tooted</system:String>
 	<system:String x:Key="Words.Progress">Edenemine</system:String>
