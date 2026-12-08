@@ -1,4 +1,4 @@
-<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:system="clr-namespace:System;assembly=mscorlib">
 	<ResourceDictionary.MergedDictionaries>
@@ -35,7 +35,7 @@
 	<system:String x:Key="Messages.EnterPort">Inserisci un numero porta (1 ~ 65535)</system:String>
 	<system:String x:Key="Messages.EnterSecretAccessKey">Inserisci la chiave segreta di accesso</system:String>
 	<system:String x:Key="Messages.EnterStorageAccount">Inserisci il nome dell'account archiviazione</system:String>
-	<system:String x:Key="Messages.EnterStorageKey">Inserisci chiave1 o chiave2</system:String>
+	<system:String x:Key="Messages.EnterStorageKey">Inserisci key1 o key2</system:String>
 	<system:String x:Key="Messages.EnterTenantID">Inserisci l'ID Tenant</system:String>
 	<system:String x:Key="Messages.EnterURL">Inserisci una URL</system:String>
 	<system:String x:Key="Messages.EnterURLStarting">Inserisci una URL che inizi con https o http</system:String>
@@ -63,14 +63,14 @@
 	<system:String x:Key="Messages.HereWeGo">CI SIAMO~</system:String>
 	<system:String x:Key="Messages.Import.Preparing">Preparazione...</system:String>
 	<system:String x:Key="Messages.Import.Removing">Rimozione unità esistenti... ({0} di {1})</system:String>
-	<system:String x:Key="Messages.Import.RemovingDisconnecting">Rimozione unità esistenti... ({0} / {1}, {2} in disconnessione)</system:String>
+	<system:String x:Key="Messages.Import.RemovingDisconnecting">Rimozione unità esistenti... ({0} di {1}, {2} in disconnessione)</system:String>
 	<system:String x:Key="Messages.Import.Removed">{0} unità esistenti rimosse.</system:String>
-	<system:String x:Key="Messages.Import.RemoveTimeout">La rimozione delle unità esistenti non è stata completata ({0} / {1} rimanenti). Importazione annullata.</system:String>
+	<system:String x:Key="Messages.Import.RemoveTimeout">La rimozione delle unità esistenti non è stata completata ({0} di {1} rimanenti). Importazione annullata.</system:String>
 	<system:String x:Key="Messages.Import.Importing">Importazione di {0} unità...</system:String>
 	<system:String x:Key="Messages.Import.Imported">{0} unità importate.</system:String>
 	<system:String x:Key="Messages.Import.NothingImported">Nessuna unità importata.</system:String>
 	<system:String x:Key="Messages.Import.SkippedDuplicate">{0} unità sono già presenti nell'elenco e non sono state importate:</system:String>
-	<system:String x:Key="Messages.Import.SkippedNoLetter">Nessuna lettera unità disponibile, quindi {0} unità non sono state importate:</system:String>
+	<system:String x:Key="Messages.Import.SkippedNoLetter">Nessuna lettera di unità disponibile, quindi {0} unità non sono state importate:</system:String>
 	<system:String x:Key="Messages.Import.Failed">Impossibile importare {0} unità:</system:String>
 	<system:String x:Key="Messages.Internet.Waiting">In attesa di una connessione internet.</system:String>
 	<system:String x:Key="Messages.Internet.CheckNetwork">Ancora nessuna connessione Internet. Verifica la connessione di rete.</system:String>
@@ -134,7 +134,7 @@
 	<system:String x:Key="Messages.UploadFailed.Title">{0} file non sono stati salvati nell'unità</system:String>
 	<system:String x:Key="Messages.UploadFailed.Title.One">1 file non è stato salvato nell'unità</system:String>
 	<system:String x:Key="Messages.UploadFailed.Guide">Copia i file in un'altra unità (ad esempio un disco locale). All'interno di questa unità i file non possono essere rinominati né spostati. Quando l'unità verrà disconnessa le modifiche andranno perse.</system:String>
-	<system:String x:Key="Messages.UploadFailed.Reopen">Per visualizzare di nuovo questo elenco fai clic sull'icona RaiDrive nella barra applicazioni.</system:String>
+	<system:String x:Key="Messages.UploadFailed.Reopen">Per visualizzare di nuovo questo elenco fai clic sull'icona RaiDrive nella barra delle applicazioni.</system:String>
 	<system:String x:Key="Messages.UploadFailed.DisconnectConfirm">Disconnettendo l'unità, le modifiche non salvate andranno perse definitivamente. Prima copia i file in un'altra unità. Vuoi disconnettere l'unità?</system:String>
 	<system:String x:Key="Messages.VolumeInvalidChar">Un'etichetta del volume non può contenere nessuno dei seguenti caratteri:</system:String>
 	<system:String x:Key="Messages.VolumeInvalidStr">Non usare i seguenti nomi riservati:</system:String>
@@ -157,9 +157,9 @@
 	<system:String x:Key="Phrases.FileInUse.One">File in uso: {0}</system:String>
 	<system:String x:Key="Phrases.FileLock.WebDAV">Blocco file WebDAV</system:String>
 	<system:String x:Key="Phrases.FilePreview">Visualizza anteprima file</system:String>
-	<system:String x:Key="Phrases.FileState.Open">Apri</system:String>
+	<system:String x:Key="Phrases.FileState.Open">Aperto</system:String>
 	<system:String x:Key="Phrases.FileState.Modified">Modificato, non ancora caricato</system:String>
-	<system:String x:Key="Phrases.FileState.Uploading">Caricamento</system:String>
+	<system:String x:Key="Phrases.FileState.Uploading">Caricamento in corso</system:String>
 	<system:String x:Key="Phrases.FileState.UploadPending">In attesa di caricamento</system:String>
 	<system:String x:Key="Phrases.FilesystemWatcher">Monitora l'accesso dei processi ai file</system:String>
 	<system:String x:Key="Phrases.FolderUrl">URL cartella</system:String>
@@ -236,7 +236,7 @@
 	<system:String x:Key="Words.Company">Azienda</system:String>
 	<system:String x:Key="Words.Connect">Connetti</system:String>
 	<system:String x:Key="Words.Connected">Collegato</system:String>
-	<system:String x:Key="Words.Container">Contenitore</system:String>
+	<system:String x:Key="Words.Container">Container</system:String>
 	<system:String x:Key="Words.Control">Controllo</system:String>
 	<system:String x:Key="Words.Controls">Controlli</system:String>
 	<system:String x:Key="Words.CountLeft">Rimanente</system:String>
@@ -329,7 +329,7 @@
 	<system:String x:Key="Words.Remove">Rimuovi</system:String>
 	<system:String x:Key="Words.Retry">Riprova</system:String>
 	<system:String x:Key="Words.SASLSAF.Repository">Repository</system:String>
-	<system:String x:Key="Words.SASLSAF.Workspace">Spazio di lavoro</system:String>
+	<system:String x:Key="Words.SASLSAF.Workspace">Workspace</system:String>
 	<system:String x:Key="Words.Save">Salva</system:String>
 	<system:String x:Key="Words.Second">secondo</system:String>
 	<system:String x:Key="Words.Seconds">secondi</system:String>
@@ -344,7 +344,7 @@
 	<system:String x:Key="Words.SharedWithMe">Abbonamenti condivisi</system:String>
 	<system:String x:Key="Words.ShareWithOther">Condividi abbonamento</system:String>
 	<system:String x:Key="Words.SignIn">Accedi</system:String>
-	<system:String x:Key="Words.SignOut">Disconnetti</system:String>
+	<system:String x:Key="Words.SignOut">Esci dall'account</system:String>
 	<system:String x:Key="Words.Site">Sito</system:String>
 	<system:String x:Key="Words.Size">Dimensione</system:String>
 	<system:String x:Key="Words.Skip">Salta</system:String>
@@ -359,7 +359,7 @@
 	<system:String x:Key="Words.State">Stato</system:String>
 	<system:String x:Key="Words.Stop">Ferma</system:String>
 	<system:String x:Key="Words.Storage">Archiviazione</system:String>
-	<system:String x:Key="Words.StorageAccount">Account archiviazione</system:String>
+	<system:String x:Key="Words.StorageAccount">Account di archiviazione</system:String>
 	<system:String x:Key="Words.Subscription">Abbonamento</system:String>
 	<system:String x:Key="Words.Tenant">Tenant</system:String>
 	<system:String x:Key="Words.Time">Tempo</system:String>
@@ -368,7 +368,7 @@
 	<system:String x:Key="Words.Type">Tipo</system:String>
 	<system:String x:Key="Words.Unlock">Sblocca</system:String>
 	<system:String x:Key="Words.Update">Aggiorna</system:String>
-	<system:String x:Key="Words.Upgrade">Aggiorna</system:String>
+	<system:String x:Key="Words.Upgrade">Upgrade</system:String>
 	<system:String x:Key="Words.Upload">Carica</system:String>
 	<system:String x:Key="Words.Username">Nome utente</system:String>
 	<system:String x:Key="Words.VolumeLabel">Etichetta volume</system:String>
