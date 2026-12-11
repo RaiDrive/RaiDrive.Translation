@@ -43,7 +43,7 @@
 	<system:String x:Key="Messages.EnterValue">Inserisci un valore</system:String>
 	<system:String x:Key="Messages.EnterVolume">Inserisci un nome etichetta volume valida</system:String>
 	<system:String x:Key="Messages.Error.CacheDiskFull">Lo spazio di archiviazione della cache non è sufficiente. Sarebbe meglio aumentare lo spazio di archiviazione.</system:String>
-	<system:String x:Key="Messages.Error.ConnectInternet">Impossibile connettersi all'archiviazione remota. Controlla la connessione Internet e riprova.</system:String>
+	<system:String x:Key="Messages.Error.ConnectInternet">Impossibile connettersi all'archiviazione remota. Controlla la connessione internet e riprova.</system:String>
 	<system:String x:Key="Messages.Error.DiskLetterExist">È necessario modificare la lettera dell'unità o il nome dell'unità.</system:String>
 	<system:String x:Key="Messages.Error.IncorrectPassword">La password inserita non è corretta. Riprova.</system:String>
 	<system:String x:Key="Messages.Error.IncorrectPIN">Il PIN non è corretto. Riprova.</system:String>
@@ -72,9 +72,9 @@
 	<system:String x:Key="Messages.Import.SkippedDuplicate">{0} unità sono già presenti nell'elenco e non sono state importate:</system:String>
 	<system:String x:Key="Messages.Import.SkippedNoLetter">Nessuna lettera di unità disponibile, quindi {0} unità non sono state importate:</system:String>
 	<system:String x:Key="Messages.Import.Failed">Impossibile importare {0} unità:</system:String>
-	<system:String x:Key="Messages.Internet.Waiting">In attesa di una connessione Internet.</system:String>
-	<system:String x:Key="Messages.Internet.CheckNetwork">Ancora nessuna connessione Internet. Verifica la connessione di rete.</system:String>
-	<system:String x:Key="Messages.InternetDown">La connessione Internet sembra non attiva. Controlla la connessione Internet.</system:String>
+	<system:String x:Key="Messages.Internet.Waiting">In attesa di una connessione internet.</system:String>
+	<system:String x:Key="Messages.Internet.CheckNetwork">Ancora nessuna connessione internet. Verifica la connessione di rete.</system:String>
+	<system:String x:Key="Messages.InternetDown">La connessione internet sembra non attiva. Controlla la connessione internet.</system:String>
 	<system:String x:Key="Messages.License.Expired">La licenza è scaduta. Scarica la nuova versione. Seleziona 'OK' per aggiornare il programma.</system:String>
 	<system:String x:Key="Messages.License.NotReady">RaiDrive non può validare la licenza.</system:String>
 	<system:String x:Key="Messages.Maximum.Drive">In questa versione è possibile creare fino a 8 unità</system:String>
